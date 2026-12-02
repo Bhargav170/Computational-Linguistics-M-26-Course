@@ -1,0 +1,211 @@
+entry,method,support,accuracy
+active.a,MFS,264,0.0
+active.a,Basic Lesk,264,0.011363636363636364
+active.a,Lesk + normalization,264,0.09090909090909091
+active.a,Lesk + normalization + POS,264,0.14772727272727273
+active.a,Improved Lesk,264,0.14772727272727273
+active.a,Improved + neighboring sentences,264,0.19696969696969696
+active.a,Naive Bayes,264,0.8068181818181818
+bad.a,MFS,314,0.25796178343949044
+bad.a,Basic Lesk,314,0.0
+bad.a,Lesk + normalization,314,0.012738853503184714
+bad.a,Lesk + normalization + POS,314,0.22611464968152867
+bad.a,Improved Lesk,314,0.22611464968152867
+bad.a,Improved + neighboring sentences,314,0.18789808917197454
+bad.a,Naive Bayes,314,0.7866242038216561
+bring.v,MFS,487,0.21765913757700206
+bring.v,Basic Lesk,487,0.16427104722792607
+bring.v,Lesk + normalization,487,0.28336755646817247
+bring.v,Lesk + normalization + POS,487,0.28336755646817247
+bring.v,Improved Lesk,487,0.2464065708418891
+bring.v,Improved + neighboring sentences,487,0.22176591375770022
+bring.v,Naive Bayes,487,0.5934291581108829
+build.v,MFS,486,0.21810699588477367
+build.v,Basic Lesk,486,0.01440329218106996
+build.v,Lesk + normalization,486,0.051440329218107
+build.v,Lesk + normalization + POS,486,0.19135802469135801
+build.v,Improved Lesk,486,0.19547325102880658
+build.v,Improved + neighboring sentences,486,0.19753086419753085
+build.v,Naive Bayes,486,0.4156378600823045
+case.n,MFS,462,0.2077922077922078
+case.n,Basic Lesk,462,0.09307359307359307
+case.n,Lesk + normalization,462,0.22510822510822512
+case.n,Lesk + normalization + POS,462,0.22510822510822512
+case.n,Improved Lesk,462,0.20562770562770563
+case.n,Improved + neighboring sentences,462,0.18614718614718614
+case.n,Naive Bayes,462,0.5865800865800865
+common.a,MFS,335,0.23582089552238805
+common.a,Basic Lesk,335,0.07462686567164178
+common.a,Lesk + normalization,335,0.08656716417910448
+common.a,Lesk + normalization + POS,335,0.21492537313432836
+common.a,Improved Lesk,335,0.21492537313432836
+common.a,Improved + neighboring sentences,335,0.2208955223880597
+common.a,Naive Bayes,335,0.6865671641791045
+critical.a,MFS,301,0.27906976744186046
+critical.a,Basic Lesk,301,0.12292358803986711
+critical.a,Lesk + normalization,301,0.2691029900332226
+critical.a,Lesk + normalization + POS,301,0.2691029900332226
+critical.a,Improved Lesk,301,0.2691029900332226
+critical.a,Improved + neighboring sentences,301,0.2558139534883721
+critical.a,Naive Bayes,301,0.8073089700996677
+extend.v,MFS,479,0.1837160751565762
+extend.v,Basic Lesk,479,0.07515657620041753
+extend.v,Lesk + normalization,479,0.12317327766179541
+extend.v,Lesk + normalization + POS,479,0.12317327766179541
+extend.v,Improved Lesk,479,0.11691022964509394
+extend.v,Improved + neighboring sentences,479,0.081419624217119
+extend.v,Naive Bayes,479,0.6325678496868476
+find.v,MFS,466,0.23605150214592274
+find.v,Basic Lesk,466,0.10944206008583691
+find.v,Lesk + normalization,466,0.03648068669527897
+find.v,Lesk + normalization + POS,466,0.18240343347639484
+find.v,Improved Lesk,466,0.16738197424892703
+find.v,Improved + neighboring sentences,466,0.12875536480686695
+find.v,Naive Bayes,466,0.6781115879828327
+follow.v,MFS,626,0.15335463258785942
+follow.v,Basic Lesk,626,0.03354632587859425
+follow.v,Lesk + normalization,626,0.13578274760383385
+follow.v,Lesk + normalization + POS,626,0.13578274760383385
+follow.v,Improved Lesk,626,0.10543130990415335
+follow.v,Improved + neighboring sentences,626,0.08945686900958466
+follow.v,Naive Bayes,626,0.646964856230032
+force.n,MFS,532,0.16353383458646617
+force.n,Basic Lesk,532,0.016917293233082706
+force.n,Lesk + normalization,532,0.18421052631578946
+force.n,Lesk + normalization + POS,532,0.21052631578947367
+force.n,Improved Lesk,532,0.17857142857142858
+force.n,Improved + neighboring sentences,532,0.18045112781954886
+force.n,Naive Bayes,532,0.849624060150376
+hold.v,MFS,600,0.08166666666666667
+hold.v,Basic Lesk,600,0.0033333333333333335
+hold.v,Lesk + normalization,600,0.06166666666666667
+hold.v,Lesk + normalization + POS,600,0.115
+hold.v,Improved Lesk,600,0.08333333333333333
+hold.v,Improved + neighboring sentences,600,0.07166666666666667
+hold.v,Naive Bayes,600,0.675
+keep.v,MFS,965,0.14093264248704662
+keep.v,Basic Lesk,965,0.008290155440414507
+keep.v,Lesk + normalization,965,0.09844559585492228
+keep.v,Lesk + normalization + POS,965,0.19378238341968912
+keep.v,Improved Lesk,965,0.17512953367875647
+keep.v,Improved + neighboring sentences,965,0.15233160621761657
+keep.v,Naive Bayes,965,0.7409326424870466
+lead.v,MFS,492,0.18699186991869918
+lead.v,Basic Lesk,492,0.0
+lead.v,Lesk + normalization,492,0.0020325203252032522
+lead.v,Lesk + normalization + POS,492,0.16260162601626016
+lead.v,Improved Lesk,492,0.13008130081300814
+lead.v,Improved + neighboring sentences,492,0.10569105691056911
+lead.v,Naive Bayes,492,0.5995934959349594
+life.n,MFS,413,0.2324455205811138
+life.n,Basic Lesk,413,0.06295399515738499
+life.n,Lesk + normalization,413,0.20581113801452786
+life.n,Lesk + normalization + POS,413,0.20581113801452786
+life.n,Improved Lesk,413,0.15254237288135594
+life.n,Improved + neighboring sentences,413,0.12832929782082325
+life.n,Naive Bayes,413,0.7893462469733656
+line.n,MFS,1016,0.0
+line.n,Basic Lesk,1016,0.007874015748031496
+line.n,Lesk + normalization,1016,0.05905511811023622
+line.n,Lesk + normalization + POS,1016,0.05905511811023622
+line.n,Improved Lesk,1016,0.0344488188976378
+line.n,Improved + neighboring sentences,1016,0.031496062992125984
+line.n,Naive Bayes,1016,0.9458661417322834
+major.a,MFS,293,0.310580204778157
+major.a,Basic Lesk,293,0.0
+major.a,Lesk + normalization,293,0.017064846416382253
+major.a,Lesk + normalization + POS,293,0.23890784982935154
+major.a,Improved Lesk,293,0.23890784982935154
+major.a,Improved + neighboring sentences,293,0.20819112627986347
+major.a,Naive Bayes,293,0.6109215017064846
+national.a,MFS,419,0.09307875894988067
+national.a,Basic Lesk,419,0.17899761336515513
+national.a,Lesk + normalization,419,0.07637231503579953
+national.a,Lesk + normalization + POS,419,0.11933174224343675
+national.a,Improved Lesk,419,0.11933174224343675
+national.a,Improved + neighboring sentences,419,0.1431980906921241
+national.a,Naive Bayes,419,0.747016706443914
+order.n,MFS,383,0.2297650130548303
+order.n,Basic Lesk,383,0.15404699738903394
+order.n,Lesk + normalization,383,0.19843342036553524
+order.n,Lesk + normalization + POS,383,0.22193211488250653
+order.n,Improved Lesk,383,0.23759791122715404
+order.n,Improved + neighboring sentences,383,0.24804177545691905
+order.n,Naive Bayes,383,0.8668407310704961
+physical.a,MFS,353,0.24362606232294617
+physical.a,Basic Lesk,353,0.2776203966005666
+physical.a,Lesk + normalization,353,0.32577903682719545
+physical.a,Lesk + normalization + POS,353,0.32577903682719545
+physical.a,Improved Lesk,353,0.32577903682719545
+physical.a,Improved + neighboring sentences,353,0.2776203966005666
+physical.a,Naive Bayes,353,0.7110481586402266
+place.n,MFS,373,0.2386058981233244
+place.n,Basic Lesk,373,0.13404825737265416
+place.n,Lesk + normalization,373,0.13136729222520108
+place.n,Lesk + normalization + POS,373,0.19571045576407506
+place.n,Improved Lesk,373,0.11528150134048257
+place.n,Improved + neighboring sentences,373,0.10991957104557641
+place.n,Naive Bayes,373,0.7131367292225201
+point.n,MFS,373,0.024128686327077747
+point.n,Basic Lesk,373,0.021447721179624665
+point.n,Lesk + normalization,373,0.09115281501340483
+point.n,Lesk + normalization + POS,373,0.0938337801608579
+point.n,Improved Lesk,373,0.13404825737265416
+point.n,Improved + neighboring sentences,373,0.1581769436997319
+point.n,Naive Bayes,373,0.7721179624664879
+position.n,MFS,439,0.20273348519362186
+position.n,Basic Lesk,439,0.07061503416856492
+position.n,Lesk + normalization,439,0.17995444191343962
+position.n,Lesk + normalization + POS,439,0.19362186788154898
+position.n,Improved Lesk,439,0.1958997722095672
+position.n,Improved + neighboring sentences,439,0.20956719817767655
+position.n,Naive Bayes,439,0.7494305239179955
+positive.a,MFS,221,0.3665158371040724
+positive.a,Basic Lesk,221,0.0
+positive.a,Lesk + normalization,221,0.013574660633484163
+positive.a,Lesk + normalization + POS,221,0.3031674208144796
+positive.a,Improved Lesk,221,0.3031674208144796
+positive.a,Improved + neighboring sentences,221,0.19457013574660634
+positive.a,Naive Bayes,221,0.8235294117647058
+professional.a,MFS,369,0.22493224932249323
+professional.a,Basic Lesk,369,0.032520325203252036
+professional.a,Lesk + normalization,369,0.024390243902439025
+professional.a,Lesk + normalization + POS,369,0.22493224932249323
+professional.a,Improved Lesk,369,0.22493224932249323
+professional.a,Improved + neighboring sentences,369,0.1978319783197832
+professional.a,Naive Bayes,369,0.7506775067750677
+regular.a,MFS,372,0.0967741935483871
+regular.a,Basic Lesk,372,0.002688172043010753
+regular.a,Lesk + normalization,372,0.005376344086021506
+regular.a,Lesk + normalization + POS,372,0.08870967741935484
+regular.a,Improved Lesk,372,0.08870967741935484
+regular.a,Improved + neighboring sentences,372,0.08602150537634409
+regular.a,Naive Bayes,372,0.7043010752688172
+security.n,MFS,416,0.21153846153846154
+security.n,Basic Lesk,416,0.22355769230769232
+security.n,Lesk + normalization,416,0.23317307692307693
+security.n,Lesk + normalization + POS,416,0.23317307692307693
+security.n,Improved Lesk,416,0.2403846153846154
+security.n,Improved + neighboring sentences,416,0.19951923076923078
+security.n,Naive Bayes,416,0.8149038461538461
+see.v,MFS,1252,0.07188498402555911
+see.v,Basic Lesk,1252,0.026357827476038338
+see.v,Lesk + normalization,1252,0.007987220447284345
+see.v,Lesk + normalization + POS,1252,0.0439297124600639
+see.v,Improved Lesk,1252,0.21725239616613418
+see.v,Improved + neighboring sentences,1252,0.28354632587859424
+see.v,Naive Bayes,1252,0.7827476038338658
+serve.v,MFS,574,0.16376306620209058
+serve.v,Basic Lesk,574,0.036585365853658534
+serve.v,Lesk + normalization,574,0.1132404181184669
+serve.v,Lesk + normalization + POS,574,0.1794425087108014
+serve.v,Improved Lesk,574,0.17770034843205576
+serve.v,Improved + neighboring sentences,574,0.16202090592334495
+serve.v,Naive Bayes,574,0.6428571428571429
+time.n,MFS,422,0.2796208530805687
+time.n,Basic Lesk,422,0.08767772511848342
+time.n,Lesk + normalization,422,0.2677725118483412
+time.n,Lesk + normalization + POS,422,0.2843601895734597
+time.n,Improved Lesk,422,0.15165876777251186
+time.n,Improved + neighboring sentences,422,0.11137440758293839
+time.n,Naive Bayes,422,0.7251184834123223

@@ -1,0 +1,13 @@
+{
+  "descriptions": 120000,
+  "unique_descriptions": 118693,
+  "duplicate_descriptions": 1307,
+  "sentences": 154277,
+  "tokens": 3737156,
+  "vocabulary": 60075,
+  "mean_sentence_length": 24.223675596492026,
+  "min_sentence_length": 1,
+  "max_sentence_length": 116,
+  "type_token_ratio": 0.016075058145819977,
+  "hapax": 20997
+}

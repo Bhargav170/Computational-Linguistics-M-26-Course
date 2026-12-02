@@ -1,0 +1,11 @@
+{
+  "train": 76049,
+  "blind": 13301,
+  "target_entries": 30,
+  "gold_senses": 222,
+  "unresolvable_gold_keys": 0,
+  "gold_not_in_pos_candidates": 0,
+  "fit": 60842,
+  "holdout": 14497,
+  "duplicate_holdout_removed": 710
+}

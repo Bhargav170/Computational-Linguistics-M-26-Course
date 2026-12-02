@@ -1,0 +1,58 @@
+Dataset: (120000, 2) 
+Missing: {'Class Index': 0, 'Description': 0} 
+Classes: {3: 30000, 4: 30000, 2: 30000, 1: 30000}
+{
+  "descriptions": 120000,
+  "unique_descriptions": 118693,
+  "duplicate_descriptions": 1307,
+  "sentences": 154277,
+  "tokens": 3737156,
+  "vocabulary": 60075,
+  "mean_sentence_length": 24.223675596492026,
+  "min_sentence_length": 1,
+  "max_sentence_length": 116,
+  "type_token_ratio": 0.016075058145819977,
+  "hapax": 20997
+}
+word  frequency
+ the     199032
+   a     108440
+  to      96815
+  of      89570
+  in      78767
+ and      66613
+  on      48064
+ for      38225
+   s      32102
+that      27560
+with      22719
+  as      21927
+ its      21266
+  at      20834
+said      20098
+  is      19995
+  by      18770
+  it      18505
+ has      18301
+ new      17392
+Building window 2
+Running SVD 2
+{'window': 2, 'vocabulary': 60075, 'nonzero': 3310915, 'total_cooccurrences': 14024898, 'density_pct': 0.09174036684966375, 'sparsity_pct': 99.90825963315034, 'csr_mib': 38.11958694458008, 'build_seconds': 0.495724791981047, 'svd_seconds': 2.401307457999792, 'dimensions': 100, 'retained_squared_energy': 0.9904320967908707, 'svd_relative_residual': 4.873898045340027e-15}
+Building window 5
+Running SVD 5
+{'window': 5, 'vocabulary': 60075, 'nonzero': 7313653, 'total_cooccurrences': 32788558, 'density_pct': 0.20265008592221298, 'sparsity_pct': 99.79734991407778, 'csr_mib': 83.92728805541992, 'build_seconds': 1.2462238330044784, 'svd_seconds': 4.733872665994568, 'dimensions': 100, 'retained_squared_energy': 0.9971430569975412, 'svd_relative_residual': 2.4838225184950535e-15}
+ window  vocabulary  nonzero  total_cooccurrences  density_pct  sparsity_pct   csr_mib  build_seconds  svd_seconds  dimensions  retained_squared_energy  svd_relative_residual
+      2       60075  3310915             14024898      0.09174      99.90826 38.119587       0.495725     2.401307         100                 0.990432           4.873898e-15
+      5       60075  7313653             32788558      0.20265      99.79735 83.927288       1.246224     4.733873         100                 0.997143           2.483823e-15
+ window    word1     word2 relationship  frequency1  frequency2    cosine
+      2      buy  purchase      synonym        1278         303  0.195484
+      2     good       bad      antonym        1006         416  0.844028
+      2      dog    animal      hyponym          59          86  0.345783
+      2    stock    market  association        1543        3102  0.281592
+      2 football inflation    unrelated        1374         344  0.065468
+      5      buy  purchase      synonym        1278         303  0.252779
+      5     good       bad      antonym        1006         416  0.795142
+      5      dog    animal      hyponym          59          86  0.267163
+      5    stock    market  association        1543        3102  0.280463
+      5 football inflation    unrelated        1374         344 -0.063618
+Part I complete.

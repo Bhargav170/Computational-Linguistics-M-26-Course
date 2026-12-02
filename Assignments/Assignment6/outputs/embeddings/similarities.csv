@@ -1,0 +1,11 @@
+window,word1,word2,relationship,frequency1,frequency2,cosine
+2,buy,purchase,synonym,1278,303,0.19548421535787203
+2,good,bad,antonym,1006,416,0.8440280860413318
+2,dog,animal,hyponym,59,86,0.34578257991402206
+2,stock,market,association,1543,3102,0.2815924330844542
+2,football,inflation,unrelated,1374,344,0.0654681789336112
+5,buy,purchase,synonym,1278,303,0.2527786275940506
+5,good,bad,antonym,1006,416,0.7951416621541599
+5,dog,animal,hyponym,59,86,0.26716311953426736
+5,stock,market,association,1543,3102,0.28046263086625933
+5,football,inflation,unrelated,1374,344,-0.0636180780800837

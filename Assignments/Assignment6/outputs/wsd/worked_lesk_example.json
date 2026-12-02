@@ -1,0 +1,112 @@
+{
+  "row": 110,
+  "entry": "critical.a",
+  "target": "critical",
+  "sentence": "Unfortunately , it was hampered in its efforts not only by the current extremely difficult political circumstances , but also by a critical shortage of financial resources , as the Commissioner-General 's report and the report of the Working Group on the funding of UNRWA both made clear.",
+  "gold": "critical%3:00:03::",
+  "prediction": "critical%3:00:03::",
+  "context_words": [
+    "a",
+    "also",
+    "and",
+    "as",
+    "both",
+    "but",
+    "by",
+    "circumstances",
+    "clear",
+    "commissioner",
+    "current",
+    "difficult",
+    "efforts",
+    "extremely",
+    "financial",
+    "funding",
+    "general",
+    "group",
+    "hampered",
+    "in",
+    "it",
+    "its",
+    "made",
+    "not",
+    "of",
+    "on",
+    "only",
+    "political",
+    "report",
+    "resources",
+    "s",
+    "shortage",
+    "the",
+    "unfortunately",
+    "unrwa",
+    "was",
+    "working"
+  ],
+  "candidates": [
+    {
+      "key": "critical%3:00:01::",
+      "gloss": "marked by a tendency to find and call attention to errors and flaws",
+      "overlap": [
+        "a",
+        "and",
+        "by"
+      ],
+      "score": 3
+    },
+    {
+      "key": "critical%3:00:04::",
+      "gloss": "at or of a point at which a property or phenomenon suffers an abrupt change especially having enough mass to sustain a chain reaction",
+      "overlap": [
+        "a",
+        "of"
+      ],
+      "score": 2
+    },
+    {
+      "key": "critical%3:00:02::",
+      "gloss": "characterized by careful evaluation and judgment",
+      "overlap": [
+        "and",
+        "by"
+      ],
+      "score": 2
+    },
+    {
+      "key": "critical%5:00:00:indispensable:00",
+      "gloss": "urgently needed; absolutely necessary",
+      "overlap": [],
+      "score": 0
+    },
+    {
+      "key": "critical%5:00:00:crucial:00",
+      "gloss": "forming or having the nature of a turning point or crisis",
+      "overlap": [
+        "a",
+        "of",
+        "the"
+      ],
+      "score": 3
+    },
+    {
+      "key": "critical%3:00:03::",
+      "gloss": "being in or verging on a state of crisis or emergency",
+      "overlap": [
+        "a",
+        "in",
+        "of",
+        "on"
+      ],
+      "score": 4
+    },
+    {
+      "key": "critical%3:01:00::",
+      "gloss": "of or involving or characteristic of critics or criticism",
+      "overlap": [
+        "of"
+      ],
+      "score": 1
+    }
+  ]
+}

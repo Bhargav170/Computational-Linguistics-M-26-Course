@@ -1,0 +1,49 @@
+Training: 76049 Blind: 13301 Target entries: 30
+train POS: 0
+train POS: 8192
+train POS: 16384
+train POS: 24576
+train POS: 32768
+train POS: 40960
+train POS: 49152
+train POS: 57344
+train POS: 65536
+train POS: 73728
+blind POS: 0
+blind POS: 8192
+Lesk predictions: 0 / 76049
+Lesk predictions: 5000 / 76049
+Lesk predictions: 10000 / 76049
+Lesk predictions: 15000 / 76049
+Lesk predictions: 20000 / 76049
+Lesk predictions: 25000 / 76049
+Lesk predictions: 30000 / 76049
+Lesk predictions: 35000 / 76049
+Lesk predictions: 40000 / 76049
+Lesk predictions: 45000 / 76049
+Lesk predictions: 50000 / 76049
+Lesk predictions: 55000 / 76049
+Lesk predictions: 60000 / 76049
+Lesk predictions: 65000 / 76049
+Lesk predictions: 70000 / 76049
+Lesk predictions: 75000 / 76049
+Lesk predictions: 0 / 13301
+Lesk predictions: 5000 / 13301
+Lesk predictions: 10000 / 13301
+Fit: 60842 Holdout: 14497 Duplicate holdout removed: 710
+           split                           method  total  answered  correct  coverage  precision   recall       f1  accuracy  macro_f1_gold_senses
+   full_training                              MFS  76049     76049    12168       1.0   0.160002 0.160002 0.160002  0.160002              0.040151
+   full_training                       Basic Lesk  76049     76049     4380       1.0   0.057594 0.057594 0.057594  0.057594              0.044946
+   full_training             Lesk + normalization  76049     76049     8236       1.0   0.108299 0.108299 0.108299  0.108299              0.099829
+   full_training       Lesk + normalization + POS  76049     76049    12676       1.0   0.166682 0.166682 0.166682  0.166682              0.119211
+   full_training                    Improved Lesk  76049     76049    12716       1.0   0.167208 0.167208 0.167208  0.167208              0.116787
+   full_training Improved + neighboring sentences  76049     76049    12216       1.0   0.160633 0.160633 0.160633  0.160633              0.114605
+labelled_holdout                              MFS  14497     14497     2387       1.0   0.164655 0.164655 0.164655  0.164655              0.040895
+labelled_holdout                       Basic Lesk  14497     14497      874       1.0   0.060288 0.060288 0.060288  0.060288              0.046114
+labelled_holdout             Lesk + normalization  14497     14497     1631       1.0   0.112506 0.112506 0.112506  0.112506              0.102755
+labelled_holdout       Lesk + normalization + POS  14497     14497     2491       1.0   0.171829 0.171829 0.171829  0.171829              0.121741
+labelled_holdout                    Improved Lesk  14497     14497     2475       1.0   0.170725 0.170725 0.170725  0.170725              0.114852
+labelled_holdout Improved + neighboring sentences  14497     14497     2362       1.0   0.162930 0.162930 0.162930  0.162930              0.111047
+labelled_holdout                      Naive Bayes  14497     14497    10546       1.0   0.727461 0.727461 0.727461  0.727461              0.539353
+{'train': 76049, 'blind': 13301, 'target_entries': 30, 'gold_senses': 222, 'unresolvable_gold_keys': 0, 'gold_not_in_pos_candidates': 0, 'fit': 60842, 'holdout': 14497, 'duplicate_holdout_removed': 710}
+Part II complete.
