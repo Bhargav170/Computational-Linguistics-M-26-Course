@@ -1,0 +1,158 @@
+{
+  "paragraph_id": 4,
+  "original_text": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+  "tree": {
+    "id": 17,
+    "start": 0,
+    "end": 331,
+    "text": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 13,
+      "start": 0,
+      "end": 138,
+      "text": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie.",
+      "relation": "same-unit",
+      "nuclearity": "NN",
+      "left": {
+        "id": 10,
+        "start": 0,
+        "end": 26,
+        "text": "The people waiting in line",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 10,
+          "text": "The people",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 1,
+          "start": 11,
+          "end": 26,
+          "text": "waiting in line",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 12,
+        "start": 27,
+        "end": 138,
+        "text": "carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 2,
+          "start": 27,
+          "end": 69,
+          "text": "carried a message, a refutation, of claims",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 11,
+          "start": 70,
+          "end": 138,
+          "text": "that the jobless could be employed if only they showed enough moxie.",
+          "relation": "Condition",
+          "nuclearity": "NS",
+          "left": {
+            "id": 3,
+            "start": 70,
+            "end": 104,
+            "text": "that the jobless could be employed",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 4,
+            "start": 105,
+            "end": 138,
+            "text": "if only they showed enough moxie.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      }
+    },
+    "right": {
+      "id": 16,
+      "start": 139,
+      "end": 331,
+      "text": "Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+      "relation": "Contrast",
+      "nuclearity": "SN",
+      "left": {
+        "id": 5,
+        "start": 139,
+        "end": 165,
+        "text": "Every rule has exceptions,",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 15,
+        "start": 166,
+        "end": 331,
+        "text": "but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+        "relation": "same-unit",
+        "nuclearity": "NN",
+        "left": {
+          "id": 14,
+          "start": 166,
+          "end": 289,
+          "text": "but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 6,
+            "start": 166,
+            "end": 244,
+            "text": "but the tragic and too-common tableaux of hundreds or even thousands of people",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 7,
+            "start": 245,
+            "end": 289,
+            "text": "snake-lining up for any task with a paycheck",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 8,
+          "start": 290,
+          "end": 331,
+          "text": "illustrates a lack of jobs, not laziness.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      }
+    }
+  }
+}

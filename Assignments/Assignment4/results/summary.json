@@ -1,0 +1,174 @@
+{
+  "args": {
+    "data_dir": "archive",
+    "train": "train.csv",
+    "dev": "validation.csv",
+    "test": "test.csv",
+    "out": "results",
+    "cache": "cache",
+    "backend": "both",
+    "limit": null,
+    "restrict_ab": false,
+    "gpu": false,
+    "no_learned_names": false,
+    "seed": 0
+  },
+  "problem1_candidate_stats_test": {
+    "examples": 2000,
+    "avg_candidates": 19.517,
+    "with_gold_antecedent": 1773,
+    "gold_coverage": 0.9949238578680203
+  },
+  "problem2_random": {
+    "mean": {
+      "precision": 0.05099,
+      "recall": 0.057518330513254376,
+      "f1": 0.05405777895573815,
+      "acc_all": 0.05099,
+      "acc_resolvable": 0.057518330513254376,
+      "n": 2000.0,
+      "n_pred": 2000.0,
+      "n_correct": 101.98,
+      "n_gold": 1773.0
+    },
+    "std": {
+      "acc_all": 0.00492898569687517,
+      "acc_resolvable": 0.0055600515475185235,
+      "f1": 0.00522553479658115
+    }
+  },
+  "problem3_most_recent": {
+    "precision": 0.119,
+    "recall": 0.13423575860124085,
+    "f1": 0.12615955473098334,
+    "acc_all": 0.119,
+    "acc_resolvable": 0.13423575860124085,
+    "n": 2000,
+    "n_pred": 2000,
+    "n_correct": 238,
+    "n_gold": 1773
+  },
+  "problem7_hobbs": {
+    "with_agreement": {
+      "precision": 0.42649272453587556,
+      "recall": 0.47941342357586014,
+      "f1": 0.45140732873074885,
+      "acc_all": 0.425,
+      "acc_resolvable": 0.47941342357586014,
+      "n": 2000,
+      "n_pred": 1993,
+      "n_correct": 850,
+      "n_gold": 1773
+    },
+    "no_agreement": {
+      "precision": 0.3036518259129565,
+      "recall": 0.34235758601240834,
+      "f1": 0.3218451749734889,
+      "acc_all": 0.3035,
+      "acc_resolvable": 0.34235758601240834,
+      "n": 2000,
+      "n_pred": 1999,
+      "n_correct": 607,
+      "n_gold": 1773
+    },
+    "dev": {
+      "precision": 0.43680709534368073,
+      "recall": 0.5025510204081632,
+      "f1": 0.46737841043890865,
+      "acc_all": 0.43832599118942733,
+      "acc_resolvable": 0.5025510204081632,
+      "n": 454,
+      "n_pred": 451,
+      "n_correct": 197,
+      "n_gold": 392
+    }
+  },
+  "lr_scratch": {
+    "params": {
+      "lr": "0.1",
+      "l2": "0.03",
+      "pos_weight": "1.0",
+      "epochs": "300"
+    },
+    "threshold": 0.1,
+    "dev": {
+      "precision": 0.5372460496613995,
+      "recall": 0.6071428571428571,
+      "f1": 0.5700598802395209,
+      "acc_all": 0.5286343612334802,
+      "acc_resolvable": 0.6071428571428571,
+      "n": 454,
+      "n_pred": 443,
+      "n_correct": 238,
+      "n_gold": 392
+    },
+    "test": {
+      "precision": 0.5389848246991105,
+      "recall": 0.580936266215454,
+      "f1": 0.5591748099891423,
+      "acc_all": 0.525,
+      "acc_resolvable": 0.580936266215454,
+      "n": 2000,
+      "n_pred": 1911,
+      "n_correct": 1030,
+      "n_gold": 1773
+    },
+    "error_categories": {
+      "confused with the other named person (A vs B)": 354,
+      "gold antecedent not among extracted candidates (chunker / POS error)": 9,
+      "no prediction (score below threshold / Hobbs found nothing)": 68,
+      "spurious prediction on a 'Neither' pronoun": 207,
+      "chose some other NP (non-name / non-entity)": 305,
+      "chose a candidate of the wrong gender": 7
+    },
+    "vs_hobbs": {
+      "both": 757,
+      "lr_only": 273,
+      "hobbs_only": 93,
+      "both_wrong": 877
+    }
+  },
+  "lr_sklearn": {
+    "params": {
+      "C": "0.001",
+      "class_weight": "None"
+    },
+    "threshold": 0.1,
+    "dev": {
+      "precision": 0.5304740406320542,
+      "recall": 0.5994897959183674,
+      "f1": 0.562874251497006,
+      "acc_all": 0.5220264317180616,
+      "acc_resolvable": 0.5994897959183674,
+      "n": 454,
+      "n_pred": 443,
+      "n_correct": 235,
+      "n_gold": 392
+    },
+    "test": {
+      "precision": 0.5392670157068062,
+      "recall": 0.580936266215454,
+      "f1": 0.559326635894651,
+      "acc_all": 0.525,
+      "acc_resolvable": 0.580936266215454,
+      "n": 2000,
+      "n_pred": 1910,
+      "n_correct": 1030,
+      "n_gold": 1773
+    },
+    "error_categories": {
+      "confused with the other named person (A vs B)": 354,
+      "gold antecedent not among extracted candidates (chunker / POS error)": 9,
+      "no prediction (score below threshold / Hobbs found nothing)": 69,
+      "spurious prediction on a 'Neither' pronoun": 207,
+      "chose some other NP (non-name / non-entity)": 304,
+      "chose a candidate of the wrong gender": 7
+    },
+    "vs_hobbs": {
+      "both": 759,
+      "lr_only": 271,
+      "hobbs_only": 91,
+      "both_wrong": 879
+    }
+  }
+}

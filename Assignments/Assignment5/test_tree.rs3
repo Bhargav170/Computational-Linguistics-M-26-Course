@@ -1,0 +1,24 @@
+<rst>
+	<header>
+		<relations>
+			<rel name="Attribution" type="rst" />
+			<rel name="Contrast" type="rst" />
+			<rel name="Elaboration" type="rst" />
+			<rel name="Explanation" type="rst" />
+			<rel name="antithesis" type="multinuc" />
+		</relations>
+	</header>
+	<body>
+		<segment id="1" parent="2" relname="Attribution">I don't believe</segment>
+		<segment id="2" parent="7" relname="span">that endorsing the Nuclear Freeze Initiative
+is the right step for California Common Cause.</segment>
+		<segment id="3" parent="8" relname="Contrast">Tempting as it may be,</segment>
+		<segment id="4" parent="8" relname="span">we shouldn't embrace every popular
+issue</segment>
+		<segment id="5" parent="4" relname="Elaboration">that comes along.</segment>
+		<group id="7" type="span" parent="10" relname="span"/>
+		<group id="9" type="span" parent="7" relname="Explanation"/>
+		<group id="8" type="span" parent="9" relname="span"/>
+		<group id="10" type="span"/>
+	</body>
+</rst>

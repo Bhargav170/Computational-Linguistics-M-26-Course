@@ -1,0 +1,158 @@
+{
+  "paragraph_id": 9,
+  "original_text": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\" ",
+  "tree": {
+    "id": 17,
+    "start": 0,
+    "end": 400,
+    "text": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 0,
+      "start": 0,
+      "end": 100,
+      "text": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight.",
+      "relation": "elementary",
+      "nuclearity": "",
+      "left": null,
+      "right": null
+    },
+    "right": {
+      "id": 16,
+      "start": 101,
+      "end": 400,
+      "text": "She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 11,
+        "start": 101,
+        "end": 226,
+        "text": "She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth.",
+        "relation": "Temporal",
+        "nuclearity": "NN",
+        "left": {
+          "id": 1,
+          "start": 101,
+          "end": 149,
+          "text": "She had been practicing a maneuver at 5,000 feet",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 10,
+          "start": 150,
+          "end": 226,
+          "text": "when she lost control and her Cessna 150 began spinning wildly toward earth.",
+          "relation": "Temporal",
+          "nuclearity": "NN",
+          "left": {
+            "id": 2,
+            "start": 150,
+            "end": 171,
+            "text": "when she lost control",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 3,
+            "start": 172,
+            "end": 226,
+            "text": "and her Cessna 150 began spinning wildly toward earth.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 15,
+        "start": 227,
+        "end": 400,
+        "text": "After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 13,
+          "start": 227,
+          "end": 369,
+          "text": "After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 4,
+            "start": 227,
+            "end": 295,
+            "text": "After several seconds of panic, she recalled her instructor's words:",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 12,
+            "start": 296,
+            "end": 369,
+            "text": "\"If you ever go into a spin in a Cessna 150, just let go of the controls.",
+            "relation": "Condition",
+            "nuclearity": "SN",
+            "left": {
+              "id": 5,
+              "start": 296,
+              "end": 340,
+              "text": "\"If you ever go into a spin in a Cessna 150,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 6,
+              "start": 341,
+              "end": 369,
+              "text": "just let go of the controls.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 14,
+          "start": 370,
+          "end": 400,
+          "text": "It's built to fly on its own.\"",
+          "relation": "Enablement",
+          "nuclearity": "NS",
+          "left": {
+            "id": 7,
+            "start": 370,
+            "end": 380,
+            "text": "It's built",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 8,
+            "start": 381,
+            "end": 400,
+            "text": "to fly on its own.\"",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      }
+    }
+  }
+}

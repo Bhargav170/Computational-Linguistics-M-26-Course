@@ -1,0 +1,22 @@
+{
+  "internal_nodes_counted": 102,
+  "relation_counts": {
+    "Elaboration": 46,
+    "Attribution": 9,
+    "same-unit": 9,
+    "Temporal": 8,
+    "Contrast": 7,
+    "Explanation": 6,
+    "Background": 6,
+    "Joint": 6,
+    "Condition": 3,
+    "Manner-Means": 1,
+    "Enablement": 1
+  },
+  "nuclearity_counts": {
+    "NS": 62,
+    "NN": 24,
+    "SN": 16
+  },
+  "failed_paragraphs": []
+}

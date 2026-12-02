@@ -1,0 +1,212 @@
+{
+  "paragraph_id": 2,
+  "original_text": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts. Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+  "tree": {
+    "id": 23,
+    "start": 0,
+    "end": 575,
+    "text": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts. Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 14,
+      "start": 0,
+      "end": 145,
+      "text": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts.",
+      "relation": "Background",
+      "nuclearity": "SN",
+      "left": {
+        "id": 0,
+        "start": 0,
+        "end": 37,
+        "text": "As your floppy drive writes or reads,",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 13,
+        "start": 38,
+        "end": 145,
+        "text": "a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 1,
+          "start": 38,
+          "end": 76,
+          "text": "a Syncom diskette is working four ways",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 2,
+          "start": 77,
+          "end": 145,
+          "text": "to keep loose particles and dust from causing soft errors, dropouts.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      }
+    },
+    "right": {
+      "id": 22,
+      "start": 146,
+      "end": 575,
+      "text": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+      "relation": "Joint",
+      "nuclearity": "NN",
+      "left": {
+        "id": 15,
+        "start": 146,
+        "end": 287,
+        "text": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time.",
+        "relation": "Temporal",
+        "nuclearity": "NS",
+        "left": {
+          "id": 3,
+          "start": 146,
+          "end": 248,
+          "text": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head,",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 4,
+          "start": 249,
+          "end": 287,
+          "text": "while lubricating it at the same time.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 21,
+        "start": 288,
+        "end": 575,
+        "text": "A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+        "relation": "Joint",
+        "nuclearity": "NN",
+        "left": {
+          "id": 16,
+          "start": 288,
+          "end": 372,
+          "text": "A carbon additive drains away static electricity before it can attract dust or lint.",
+          "relation": "Temporal",
+          "nuclearity": "NS",
+          "left": {
+            "id": 5,
+            "start": 288,
+            "end": 336,
+            "text": "A carbon additive drains away static electricity",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 6,
+            "start": 337,
+            "end": 372,
+            "text": "before it can attract dust or lint.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 20,
+          "start": 373,
+          "end": 575,
+          "text": "Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+          "relation": "Joint",
+          "nuclearity": "NN",
+          "left": {
+            "id": 7,
+            "start": 373,
+            "end": 447,
+            "text": "Strong binders hold the signal-carrying oxides tightly within the coating.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 19,
+            "start": 448,
+            "end": 575,
+            "text": "And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+            "relation": "same-unit",
+            "nuclearity": "NN",
+            "left": {
+              "id": 17,
+              "start": 448,
+              "end": 514,
+              "text": "And the non-woven jacket liner, more than just wiping the surface,",
+              "relation": "Background",
+              "nuclearity": "NS",
+              "left": {
+                "id": 8,
+                "start": 448,
+                "end": 479,
+                "text": "And the non-woven jacket liner,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 9,
+                "start": 480,
+                "end": 514,
+                "text": "more than just wiping the surface,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            },
+            "right": {
+              "id": 18,
+              "start": 515,
+              "end": 575,
+              "text": "provides thousands of tiny pockets to keep what it collects.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 10,
+                "start": 515,
+                "end": 549,
+                "text": "provides thousands of tiny pockets",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 11,
+                "start": 550,
+                "end": 575,
+                "text": "to keep what it collects.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

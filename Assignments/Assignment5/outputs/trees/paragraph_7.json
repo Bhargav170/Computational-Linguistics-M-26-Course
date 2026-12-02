@@ -1,0 +1,122 @@
+{
+  "paragraph_id": 7,
+  "original_text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+  "tree": {
+    "id": 13,
+    "start": 0,
+    "end": 446,
+    "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 12,
+      "start": 0,
+      "end": 294,
+      "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 10,
+        "start": 0,
+        "end": 173,
+        "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities.",
+        "relation": "same-unit",
+        "nuclearity": "NN",
+        "left": {
+          "id": 8,
+          "start": 0,
+          "end": 89,
+          "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research,",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 0,
+            "start": 0,
+            "end": 29,
+            "text": "ZPG's 1985 Urban Stress Test,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 1,
+            "start": 30,
+            "end": 89,
+            "text": "created after months of persistent and exhaustive research,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 9,
+          "start": 90,
+          "end": 173,
+          "text": "is the nation's first survey of how population-linked pressures affect U.S. cities.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 2,
+            "start": 90,
+            "end": 118,
+            "text": "is the nation's first survey",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 3,
+            "start": 119,
+            "end": 173,
+            "text": "of how population-linked pressures affect U.S. cities.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 11,
+        "start": 174,
+        "end": 294,
+        "text": "It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 4,
+          "start": 174,
+          "end": 223,
+          "text": "It ranks 184 urban areas on 11 different criteria",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 5,
+          "start": 224,
+          "end": 294,
+          "text": "ranging from crowding and birth rates to air quality and toxic wastes.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      }
+    },
+    "right": {
+      "id": 6,
+      "start": 295,
+      "end": 446,
+      "text": "The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+      "relation": "elementary",
+      "nuclearity": "",
+      "left": null,
+      "right": null
+    }
+  }
+}

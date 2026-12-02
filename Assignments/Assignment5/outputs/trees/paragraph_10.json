@@ -1,0 +1,248 @@
+{
+  "paragraph_id": 10,
+  "original_text": "This paper is part of an effort to relate various accounts. It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+  "tree": {
+    "id": 27,
+    "start": 0,
+    "end": 572,
+    "text": "This paper is part of an effort to relate various accounts. It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 15,
+      "start": 0,
+      "end": 59,
+      "text": "This paper is part of an effort to relate various accounts.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 0,
+        "start": 0,
+        "end": 31,
+        "text": "This paper is part of an effort",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 1,
+        "start": 32,
+        "end": 59,
+        "text": "to relate various accounts.",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      }
+    },
+    "right": {
+      "id": 26,
+      "start": 60,
+      "end": 572,
+      "text": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 17,
+        "start": 60,
+        "end": 187,
+        "text": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 16,
+          "start": 60,
+          "end": 133,
+          "text": "It is the first in a pair of papers that compare two particular accounts:",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 2,
+            "start": 60,
+            "end": 95,
+            "text": "It is the first in a pair of papers",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 3,
+            "start": 96,
+            "end": 133,
+            "text": "that compare two particular accounts:",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 4,
+          "start": 134,
+          "end": 187,
+          "text": "Rhetorical Structure Theory and Systemic Linguistics.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 25,
+        "start": 188,
+        "end": 572,
+        "text": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 22,
+          "start": 188,
+          "end": 433,
+          "text": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+          "relation": "Contrast",
+          "nuclearity": "NN",
+          "left": {
+            "id": 20,
+            "start": 188,
+            "end": 336,
+            "text": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts.",
+            "relation": "same-unit",
+            "nuclearity": "NN",
+            "left": {
+              "id": 18,
+              "start": 188,
+              "end": 246,
+              "text": "Rhetorical Structure Theory, initially formulated in 1983,",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 5,
+                "start": 188,
+                "end": 216,
+                "text": "Rhetorical Structure Theory,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 6,
+                "start": 217,
+                "end": 246,
+                "text": "initially formulated in 1983,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            },
+            "right": {
+              "id": 19,
+              "start": 247,
+              "end": 336,
+              "text": "describes texts in terms of functionally-defined relations that hold between their parts.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 7,
+                "start": 247,
+                "end": 305,
+                "text": "describes texts in terms of functionally-defined relations",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 8,
+                "start": 306,
+                "end": 336,
+                "text": "that hold between their parts.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          },
+          "right": {
+            "id": 21,
+            "start": 337,
+            "end": 433,
+            "text": "Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 9,
+              "start": 337,
+              "end": 403,
+              "text": "Systemic Linguistics is a much more comprehensive view of language",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 10,
+              "start": 404,
+              "end": 433,
+              "text": "initiated in the early 1960s.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 24,
+          "start": 434,
+          "end": 572,
+          "text": "Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+          "relation": "Contrast",
+          "nuclearity": "SN",
+          "left": {
+            "id": 11,
+            "start": 434,
+            "end": 474,
+            "text": "Where the two approaches are comparable,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 23,
+            "start": 475,
+            "end": 572,
+            "text": "Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 12,
+              "start": 475,
+              "end": 547,
+              "text": "Systemic Linguistics describes texts in terms of categories of processes",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 13,
+              "start": 548,
+              "end": 572,
+              "text": "which the texts perform.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "method": "Logistic regression with leave-one-paragraph-out evaluation",
+  "training_sentence_count": 38,
+  "positive_key_sentences": 30,
+  "negative_sentences": 8,
+  "leave_one_paragraph_out_metrics": {
+    "accuracy": 0.6052631578947368,
+    "precision": 0.8,
+    "recall": 0.6666666666666666,
+    "f1": 0.7272727272727273
+  },
+  "top_coefficients_by_absolute_magnitude": [
+    {
+      "feature": "N_relation_joint",
+      "coefficient": 1.3250256062300532
+    },
+    {
+      "feature": "is_first",
+      "coefficient": 0.8014536808566693
+    },
+    {
+      "feature": "S_relation_elaboration",
+      "coefficient": 0.5226892160018813
+    },
+    {
+      "feature": "N_relation_elaboration",
+      "coefficient": -0.5139251889262739
+    },
+    {
+      "feature": "mean_edu_overlap",
+      "coefficient": 0.5070365851238329
+    },
+    {
+      "feature": "N_relation_contrast",
+      "coefficient": -0.4795965250203815
+    },
+    {
+      "feature": "S_relation_explanation",
+      "coefficient": -0.4261015003276369
+    },
+    {
+      "feature": "sentence_length",
+      "coefficient": 0.41852418431226834
+    },
+    {
+      "feature": "nuclearity_N",
+      "coefficient": 0.3976988519093068
+    },
+    {
+      "feature": "relative_position",
+      "coefficient": -0.35572539171120043
+    },
+    {
+      "feature": "max_edu_overlap",
+      "coefficient": 0.31708171614848785
+    },
+    {
+      "feature": "N_relation_background",
+      "coefficient": -0.19509784629052135
+    },
+    {
+      "feature": "S_relation_enablement",
+      "coefficient": -0.18311447557556226
+    },
+    {
+      "feature": "N_relation_same_unit",
+      "coefficient": 0.16844314923566192
+    },
+    {
+      "feature": "S_relation_condition",
+      "coefficient": 0.14646852885804823
+    },
+    {
+      "feature": "S_relation_manner_means",
+      "coefficient": 0.11120783437661531
+    },
+    {
+      "feature": "N_relation_enablement",
+      "coefficient": -0.10986868534533735
+    },
+    {
+      "feature": "N_relation_temporal",
+      "coefficient": 0.10069901355083007
+    },
+    {
+      "feature": "S_relation_attribution",
+      "coefficient": -0.08555807744054901
+    },
+    {
+      "feature": "S_relation_background",
+      "coefficient": -0.08113327839563728
+    },
+    {
+      "feature": "N_relation_condition",
+      "coefficient": 0.06178362245255883
+    },
+    {
+      "feature": "N_relation_manner_means",
+      "coefficient": 0.05621745263472899
+    },
+    {
+      "feature": "nuclearity_S",
+      "coefficient": -0.0463004125044324
+    },
+    {
+      "feature": "N_relation_explanation",
+      "coefficient": -0.04209374888320055
+    },
+    {
+      "feature": "S_relation_temporal",
+      "coefficient": -0.026705029455645072
+    },
+    {
+      "feature": "N_relation_attribution",
+      "coefficient": 0.026112002271187894
+    },
+    {
+      "feature": "S_relation_contrast",
+      "coefficient": -0.02405363054594688
+    },
+    {
+      "feature": "is_last",
+      "coefficient": 0.0137144548483385
+    }
+  ],
+  "all_coefficients": [
+    {
+      "feature": "N_relation_joint",
+      "coefficient": 1.3250256062300532
+    },
+    {
+      "feature": "is_first",
+      "coefficient": 0.8014536808566693
+    },
+    {
+      "feature": "S_relation_elaboration",
+      "coefficient": 0.5226892160018813
+    },
+    {
+      "feature": "N_relation_elaboration",
+      "coefficient": -0.5139251889262739
+    },
+    {
+      "feature": "mean_edu_overlap",
+      "coefficient": 0.5070365851238329
+    },
+    {
+      "feature": "N_relation_contrast",
+      "coefficient": -0.4795965250203815
+    },
+    {
+      "feature": "S_relation_explanation",
+      "coefficient": -0.4261015003276369
+    },
+    {
+      "feature": "sentence_length",
+      "coefficient": 0.41852418431226834
+    },
+    {
+      "feature": "nuclearity_N",
+      "coefficient": 0.3976988519093068
+    },
+    {
+      "feature": "relative_position",
+      "coefficient": -0.35572539171120043
+    },
+    {
+      "feature": "max_edu_overlap",
+      "coefficient": 0.31708171614848785
+    },
+    {
+      "feature": "N_relation_background",
+      "coefficient": -0.19509784629052135
+    },
+    {
+      "feature": "S_relation_enablement",
+      "coefficient": -0.18311447557556226
+    },
+    {
+      "feature": "N_relation_same_unit",
+      "coefficient": 0.16844314923566192
+    },
+    {
+      "feature": "S_relation_condition",
+      "coefficient": 0.14646852885804823
+    },
+    {
+      "feature": "S_relation_manner_means",
+      "coefficient": 0.11120783437661531
+    },
+    {
+      "feature": "N_relation_enablement",
+      "coefficient": -0.10986868534533735
+    },
+    {
+      "feature": "N_relation_temporal",
+      "coefficient": 0.10069901355083007
+    },
+    {
+      "feature": "S_relation_attribution",
+      "coefficient": -0.08555807744054901
+    },
+    {
+      "feature": "S_relation_background",
+      "coefficient": -0.08113327839563728
+    },
+    {
+      "feature": "N_relation_condition",
+      "coefficient": 0.06178362245255883
+    },
+    {
+      "feature": "N_relation_manner_means",
+      "coefficient": 0.05621745263472899
+    },
+    {
+      "feature": "nuclearity_S",
+      "coefficient": -0.0463004125044324
+    },
+    {
+      "feature": "N_relation_explanation",
+      "coefficient": -0.04209374888320055
+    },
+    {
+      "feature": "S_relation_temporal",
+      "coefficient": -0.026705029455645072
+    },
+    {
+      "feature": "N_relation_attribution",
+      "coefficient": 0.026112002271187894
+    },
+    {
+      "feature": "S_relation_contrast",
+      "coefficient": -0.02405363054594688
+    },
+    {
+      "feature": "is_last",
+      "coefficient": 0.0137144548483385
+    }
+  ],
+  "sentence_predictions": [
+    {
+      "paragraph_id": 1,
+      "sentence_index": 1,
+      "sentence": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 1,
+      "sentence_index": 2,
+      "sentence": "Tempting as it may be, we shouldn't embrace every popular issue that comes along.",
+      "gold_label": 0,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 1,
+      "sentence_index": 3,
+      "sentence": "When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job.",
+      "gold_label": 0,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 1,
+      "sentence_index": 4,
+      "sentence": "Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 2,
+      "sentence_index": 1,
+      "sentence": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 2,
+      "sentence_index": 2,
+      "sentence": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 2,
+      "sentence_index": 3,
+      "sentence": "A carbon additive drains away static electricity before it can attract dust or lint.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 2,
+      "sentence_index": 4,
+      "sentence": "Strong binders hold the signal-carrying oxides tightly within the coating.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 2,
+      "sentence_index": 5,
+      "sentence": "And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 3,
+      "sentence_index": 1,
+      "sentence": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 3,
+      "sentence_index": 2,
+      "sentence": "Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 3,
+      "sentence_index": 3,
+      "sentence": "Leaf textures and colors will also be important.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 3,
+      "sentence_index": 4,
+      "sentence": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 4,
+      "sentence_index": 1,
+      "sentence": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 4,
+      "sentence_index": 2,
+      "sentence": "Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 5,
+      "sentence_index": 1,
+      "sentence": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 5,
+      "sentence_index": 2,
+      "sentence": "We say \"to-mah-to\" and Arizonans say \"to-may-to.\" We call the hood of a car a \"bonnet\" and the trunk a boot.",
+      "gold_label": 0,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 5,
+      "sentence_index": 3,
+      "sentence": "Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+      "gold_label": 0,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 6,
+      "sentence_index": 1,
+      "sentence": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 6,
+      "sentence_index": 2,
+      "sentence": "\"Smile at your wives,\" she told them.",
+      "gold_label": 0,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 6,
+      "sentence_index": 3,
+      "sentence": "\"Smile at your husbands.\" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus.",
+      "gold_label": 0,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 6,
+      "sentence_index": 4,
+      "sentence": "He can be very demanding.\"",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 7,
+      "sentence_index": 1,
+      "sentence": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 7,
+      "sentence_index": 2,
+      "sentence": "It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 7,
+      "sentence_index": 3,
+      "sentence": "The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 8,
+      "sentence_index": 1,
+      "sentence": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 8,
+      "sentence_index": 2,
+      "sentence": "The contents of shipwrecks are an equally valuable archaeological resource.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 8,
+      "sentence_index": 3,
+      "sentence": "Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 8,
+      "sentence_index": 4,
+      "sentence": "Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 9,
+      "sentence_index": 1,
+      "sentence": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 9,
+      "sentence_index": 2,
+      "sentence": "She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 9,
+      "sentence_index": 3,
+      "sentence": "After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls.",
+      "gold_label": 1,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 9,
+      "sentence_index": 4,
+      "sentence": "It's built to fly on its own.\"",
+      "gold_label": 0,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 10,
+      "sentence_index": 1,
+      "sentence": "This paper is part of an effort to relate various accounts.",
+      "gold_label": 0,
+      "loo_prediction": 1
+    },
+    {
+      "paragraph_id": 10,
+      "sentence_index": 2,
+      "sentence": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 10,
+      "sentence_index": 3,
+      "sentence": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 10,
+      "sentence_index": 4,
+      "sentence": "Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    },
+    {
+      "paragraph_id": 10,
+      "sentence_index": 5,
+      "sentence": "Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+      "gold_label": 1,
+      "loo_prediction": 0
+    }
+  ],
+  "interpretation_caution": "The dataset contains only ten paragraphs and labels are manually defined in make_summaries.py. Coefficients are exploratory, not generalizable evidence about RST theory."
+}

@@ -1,0 +1,373 @@
+[
+  {
+    "paragraph_id": 1,
+    "original_paragraph": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause. Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job. Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause.",
+        "score": 2.264846
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "Tempting as it may be, we shouldn't embrace every popular issue that comes along.",
+        "score": 1.736361
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job.",
+        "score": 1.846431
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+        "score": 1.470182
+      }
+    ],
+    "rule_based_summary": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job.",
+    "selected_sentence_indices": [
+      1,
+      3
+    ],
+    "chatgpt_baseline_summary": "The author argues that California Common Cause should not endorse the Nuclear Freeze Initiative because other organizations already address popular issues effectively. The organization would be more effective by concentrating its limited resources on governmental structure and process, its longstanding core agenda.",
+    "gold_key_sentence_indices": [
+      1,
+      4
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 2,
+    "original_paragraph": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts. Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts.",
+        "score": 1.31337
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time.",
+        "score": 1.856501
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "A carbon additive drains away static electricity before it can attract dust or lint.",
+        "score": 1.535117
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "Strong binders hold the signal-carrying oxides tightly within the coating.",
+        "score": 3.045234
+      },
+      {
+        "sentence_index": 5,
+        "sentence": "And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+        "score": 1.136988
+      }
+    ],
+    "rule_based_summary": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. Strong binders hold the signal-carrying oxides tightly within the coating.",
+    "selected_sentence_indices": [
+      2,
+      4
+    ],
+    "chatgpt_baseline_summary": "A Syncom diskette uses four complementary mechanisms to reduce dust-related read and write errors. Its coating cleans and lubricates the drive head, the carbon additive dissipates static, binders secure the oxides, and the jacket liner collects dust.",
+    "gold_key_sentence_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 3,
+    "original_paragraph": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors. Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors.",
+        "score": 1.499466
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.",
+        "score": 1.32162
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "Leaf textures and colors will also be important.",
+        "score": 2.599102
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+        "score": 1.625519
+      }
+    ],
+    "rule_based_summary": "Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+    "selected_sentence_indices": [
+      3,
+      4
+    ],
+    "chatgpt_baseline_summary": "A Victorian-style flower arrangement should combine varied shapes, sizes, forms, and complementary colors. Tall plants should be surrounded by smaller and trailing plants, while contrasting foliage such as dusty miller, lotus vine, and coleus adds texture and color.",
+    "gold_key_sentence_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 4,
+    "original_paragraph": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie.",
+        "score": 1.002958
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+        "score": 1.35445
+      }
+    ],
+    "rule_based_summary": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+    "selected_sentence_indices": [
+      1,
+      2
+    ],
+    "chatgpt_baseline_summary": "Long lines of people seeking work challenge the claim that unemployed people simply lack initiative. Such queues point to a shortage of available jobs rather than laziness.",
+    "gold_key_sentence_indices": [
+      1,
+      2
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 5,
+    "original_paragraph": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\" We call the hood of a car a \"bonnet\" and the trunk a boot. Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation.",
+        "score": 1.44431
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "We say \"to-mah-to\" and Arizonans say \"to-may-to.\" We call the hood of a car a \"bonnet\" and the trunk a boot.",
+        "score": 1.545148
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+        "score": 1.090893
+      }
+    ],
+    "rule_based_summary": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\" We call the hood of a car a \"bonnet\" and the trunk a boot.",
+    "selected_sentence_indices": [
+      1,
+      2
+    ],
+    "chatgpt_baseline_summary": "During a visit to a model house in Scottsdale, the narrator's wife discusses differences between British and American vocabulary with real-estate agents. Asked what she would call a large chandelier, she humorously replies, “Ostentatious.”",
+    "gold_key_sentence_indices": [
+      1,
+      4
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 6,
+    "original_paragraph": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. \"Smile at your wives,\" she told them. \"Smile at your husbands.\" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families.",
+        "score": 1.936432
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "\"Smile at your wives,\" she told them.",
+        "score": 1.899907
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "\"Smile at your husbands.\" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus.",
+        "score": 0.795593
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "He can be very demanding.\"",
+        "score": 2.569841
+      }
+    ],
+    "rule_based_summary": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. He can be very demanding.\"",
+    "selected_sentence_indices": [
+      1,
+      4
+    ],
+    "chatgpt_baseline_summary": "A group of American visitors asks Mother Teresa for advice to take home to their families, and she urges them to smile at their spouses. When asked whether she is married, she explains that even smiling at Jesus can be difficult because he is demanding.",
+    "gold_key_sentence_indices": [
+      1,
+      4
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 7,
+    "original_paragraph": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities.",
+        "score": 1.277504
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.",
+        "score": 1.347258
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+        "score": 1.39
+      }
+    ],
+    "rule_based_summary": "It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+    "selected_sentence_indices": [
+      2,
+      3
+    ],
+    "chatgpt_baseline_summary": "ZPG's 1985 Urban Stress Test ranks 184 urban areas using 11 criteria related to population pressures, including crowding, birth rates, air quality, and toxic waste. It turns complex research into an accessible tool for citizens, officials, and opinion leaders.",
+    "gold_key_sentence_indices": [
+      1,
+      2,
+      3
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 8,
+    "original_paragraph": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves. The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves.",
+        "score": 1.851405
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "The contents of shipwrecks are an equally valuable archaeological resource.",
+        "score": 2.763173
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site.",
+        "score": 2.001386
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+        "score": 1.313674
+      }
+    ],
+    "rule_based_summary": "The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site.",
+    "selected_sentence_indices": [
+      2,
+      3
+    ],
+    "chatgpt_baseline_summary": "Archaeologists learn about ancient shipbuilding by excavating ship remains and studying shipwreck contents. Shipwrecks preserve a snapshot of a particular moment in time and can retain perishable materials that rarely survive on land.",
+    "gold_key_sentence_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 9,
+    "original_paragraph": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight.",
+        "score": 2.08
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth.",
+        "score": 1.282278
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls.",
+        "score": 1.176929
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "It's built to fly on its own.\"",
+        "score": 1.2741
+      }
+    ],
+    "rule_based_summary": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth.",
+    "selected_sentence_indices": [
+      1,
+      2
+    ],
+    "chatgpt_baseline_summary": "Susan Smart recounts a frightening solo flight in which her Cessna 150 began spinning out of control at 5,000 feet. Remembering her instructor's advice, she lets go of the controls because the aircraft is designed to recover on its own.",
+    "gold_key_sentence_indices": [
+      1,
+      2,
+      3
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  },
+  {
+    "paragraph_id": 10,
+    "original_paragraph": "This paper is part of an effort to relate various accounts. It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+    "sentences": [
+      {
+        "sentence_index": 1,
+        "sentence": "This paper is part of an effort to relate various accounts.",
+        "score": 1.802704
+      },
+      {
+        "sentence_index": 2,
+        "sentence": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics.",
+        "score": 1.410506
+      },
+      {
+        "sentence_index": 3,
+        "sentence": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts.",
+        "score": 1.486442
+      },
+      {
+        "sentence_index": 4,
+        "sentence": "Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+        "score": 2.081367
+      },
+      {
+        "sentence_index": 5,
+        "sentence": "Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+        "score": 1.494174
+      }
+    ],
+    "rule_based_summary": "This paper is part of an effort to relate various accounts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+    "selected_sentence_indices": [
+      1,
+      4
+    ],
+    "chatgpt_baseline_summary": "The paper compares Rhetorical Structure Theory and Systemic Linguistics as approaches to describing text. RST models functional relations between text parts, while Systemic Linguistics is a broader account that describes texts in terms of processes they perform.",
+    "gold_key_sentence_indices": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "method_note": "RST-informed heuristic using leaf/EDU overlap, ancestor nuclearity, relation priors, depth and sentence position."
+  }
+]

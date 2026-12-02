@@ -1,0 +1,140 @@
+{
+  "paragraph_id": 8,
+  "original_text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves. The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+  "tree": {
+    "id": 15,
+    "start": 0,
+    "end": 524,
+    "text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves. The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+    "relation": "Joint",
+    "nuclearity": "NN",
+    "left": {
+      "id": 9,
+      "start": 0,
+      "end": 167,
+      "text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 0,
+        "start": 0,
+        "end": 105,
+        "text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 1,
+        "start": 106,
+        "end": 167,
+        "text": "who have painstakingly excavated remains of ships themselves.",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      }
+    },
+    "right": {
+      "id": 14,
+      "start": 168,
+      "end": 524,
+      "text": "The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+      "relation": "Explanation",
+      "nuclearity": "NS",
+      "left": {
+        "id": 2,
+        "start": 168,
+        "end": 243,
+        "text": "The contents of shipwrecks are an equally valuable archaeological resource.",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 13,
+        "start": 244,
+        "end": 524,
+        "text": "Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 10,
+          "start": 244,
+          "end": 410,
+          "text": "Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site.",
+          "relation": "Explanation",
+          "nuclearity": "SN",
+          "left": {
+            "id": 3,
+            "start": 244,
+            "end": 307,
+            "text": "Since the objects in a wreck represent a single moment in time,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 4,
+            "start": 308,
+            "end": 410,
+            "text": "they provide better chronological information than even the most carefully excavated terrestrial site.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 12,
+          "start": 411,
+          "end": 524,
+          "text": "Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+          "relation": "same-unit",
+          "nuclearity": "NN",
+          "left": {
+            "id": 11,
+            "start": 411,
+            "end": 492,
+            "text": "Moreover, perishable items such as foodstuffs, which do not survive well on land,",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 5,
+              "start": 411,
+              "end": 457,
+              "text": "Moreover, perishable items such as foodstuffs,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 6,
+              "start": 458,
+              "end": 492,
+              "text": "which do not survive well on land,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 7,
+            "start": 493,
+            "end": 524,
+            "text": "are often preserved underwater.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      }
+    }
+  }
+}

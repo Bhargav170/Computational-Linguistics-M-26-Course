@@ -1,0 +1,252 @@
+Error analysis for Hobbs
+604	chose some other NP (non-name / non-entity)
+303	confused with the other named person (A vs B)
+227	spurious prediction on a 'Neither' pronoun
+9	gold antecedent not among extracted candidates (chunker / POS error)
+7	no prediction (score below threshold / Hobbs found nothing)
+
+[chose some other NP (non-name / non-entity)]
+  id=test-1  pronoun=His
+  gold=['B:Dehner']  predicted='alternate captain Ryan Suter'
+  ...nd was picked up by fellow DEL side EHC Wolfsburg in July 2016. Former NHLer Gary Suter and Olympic-medalist Bob Suter are Dehner's uncles. [[His]] cousin is Minnesota Wild's alternate captain Ryan Suter....
+
+[confused with the other named person (A vs B)]
+  id=test-2  pronoun=him
+  gold=['A:Alonso']  predicted='coach Alfredo Di St*fano'
+  ...81 ``Nacional'' tournament (which River would eventually win), Alonso often clashed with then coach Alfredo Di St*fano (who seldom selected [[him]] for the first team and instead put younger players such as Carlos Daniel Tapia and Jose Maria Vieta in his position)....
+
+[confused with the other named person (A vs B)]
+  id=test-3  pronoun=He
+  gold=['A:Ali Aladhadh']  predicted="Saddam's"
+  ... Dr. Ali Aladhadh a candidate to lead the clan. A contributor to Iraq's liberation, Ali Aladhadh and a long time oppose to Saddam's regime. [[He]] was ambushed with his pregnant wife on his way to the hospital in 2006 by Iraqi insurgents....
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-4  pronoun=his
+  gold=['B:Pisciotta']  predicted='the MPs Mattarella'
+  ...nd Marchesano were declared innocent by the Court of Appeal of Palermo, at a trial which dealt with their alleged role in the event. During [[his]] trial Pisciotta could not account for Giuliano's documents in which he named the high-ranking government officials and mafiosi involved wit...
+
+[chose some other NP (non-name / non-entity)]
+  id=test-6  pronoun=her
+  gold=['A:Jewel Staite']  predicted='Jennifer Keller'
+  ...er Keller while writing ``First Strike''. The producers decided to cast Jewel Staite for the role as Keller after they enjoyed working with [[her]] previously as Ellia in ``Instinct''....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-8  pronoun=her
+  gold=['B:Jeni']  predicted="Jeni's"
+  ...back to the cottage to set a trap to kill the monster, but the leprechaun tricks Sophie and Ben into striking Jeni with their axes, killing [[her]]....
+
+[confused with the other named person (A vs B)]
+  id=test-9  pronoun=he
+  gold=['A:Malave']  predicted='Greg Joiner'
+  ...Lampkin by an eighth-round knockout. Malave took a fight in Boston, Mass. against Greg Joiner, winning by a knockout in the 3rd round. Then [[he]] faced former World Lightweight Champion Ken Buchanan, losing by a TKO in the 7th round September 1, 1973, which turned out to be his last p...
+
+[chose some other NP (non-name / non-entity)]
+  id=test-10  pronoun=her
+  gold=['B:Lorrie Morgan']  predicted='Go Away'
+  ... Majeski and Sunny Russ, and recorded by American country music artist Lorrie Morgan. It was released in July 1997 as the first single from [[her]] album Shakin' Things Up....
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-12  pronoun=she
+  gold=['Neither']  predicted='Dolores'
+  ... dating someone beneath their social status. Dolores and Rosalinda's sister, Fedra (Halili) also does not accept their relationship because [[she]] is also infatuated with Fernando Jose....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-14  pronoun=he
+  gold=['B:Hanson']  predicted='the Conservatorium'
+  ...is studies at the Conservatorium. Following a year of study with Alex Bernard, the Conservatorium offered Hanson a place on the staff which [[he]] accepted....
+
+[confused with the other named person (A vs B)]
+  id=test-18  pronoun=her
+  gold=['B:Jillian']  predicted='Dunaway'
+  ...Neeson. Dunaway and Vereen were nominated for Golden Globe Awards, and Jillian and Burton were nominated for Emmy Awards. Bob Hope selected [[her]] to appear in six of his television specials, including two entertaining U.S. troops stationed in Beirut (1984) and Saudi Arabia (1991)....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-21  pronoun=his
+  gold=['B:Rabelais']  predicted='the Sorbonne'
+  ...spent some time in hiding, threatened by being labeled a heretic. Only the protection of du Bellay saved Rabelais after the condemnation of [[his]] novel by the Sorbonne....
+
+[confused with the other named person (A vs B)]
+  id=test-22  pronoun=her
+  gold=['A:Caitlin Fairchild']  predicted='no idea Sarah'
+  ...eam is still adjusting to Sarah's sexual orientation. For some time, Caitlin Fairchild had no idea Sarah was attracted to women, especially [[her]], leading to at least one incident where Caitlin innocently changed clothing in front of her....
+
+[confused with the other named person (A vs B)]
+  id=test-23  pronoun=he
+  gold=['A:Chaucer']  predicted="Aeneas's"
+  ...inds a brass tablet recounting the Aeneid. Chaucer goes into much further detail during the story of Aeneas's betrayal of Dido, after which [[he]] lists other women in Greek mythology who were betrayed by their lovers, which led to their deaths....
+
+[confused with the other named person (A vs B)]
+  id=test-25  pronoun=his
+  gold=['A:Oliver Turvey']  predicted='Luca Filippi'
+  ...ddax) to secure third with three laps to go. Oliver Turvey finished fifth for iSport ahead of Super Nova's Luca Filippi, the Italian taking [[his]] first point since returning to the series at Silverstone....
+
+[confused with the other named person (A vs B)]
+  id=test-26  pronoun=his
+  gold=['B:Huang Zongxi']  predicted='Liang Qichao'
+  ...as the first great history of Chinese philosophy. The work was later lauded by Liang Qichao as a new kind of historiography. At the time of [[his]] death, Huang Zongxi left behind an uncompleted survey of the Song and Yuan dynasties....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-28  pronoun=her
+  gold=['B:Juliana']  predicted='the Kempeitai'
+  ...hi Kido. The series takes place in an alternate 1962. Juliana Crain is a San Francisco woman who becomes entangled with the resistance when [[her]] half-sister Trudy is killed by the Kempeitai, just after giving Juliana a film reel that contains newsreel-style footage depicting an alter...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-29  pronoun=she
+  gold=['Neither']  predicted='Karen'
+  ... resignation, but Smith denies his request before delivering the film to Hitler. Karen and Lem confront Juliana for not shooting Joe before [[she]] is tranquilized....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-30  pronoun=his
+  gold=['A:Arlo']  predicted='an actor'
+  ...l scenes. This film, also called Alice's Restaurant, featured Arlo and several other figures in the song portraying themselves. The part of [[his]] father Woody Guthrie, who had died in 1967, was played by an actor, Joseph Boley;...
+
+[confused with the other named person (A vs B)]
+  id=test-32  pronoun=his
+  gold=['A:Earl of Crawford']  predicted='Mr. Phelps'
+  ...petition having been presented to the Council of State by John, Earl of Crawford, order was made September 1, 1653, that Mr. Phelps examine [[his]] books as to what was done by the Commissioners who had then lately been sent into Scotland as to whether any order was given by them for al...
+
+[chose some other NP (non-name / non-entity)]
+  id=test-34  pronoun=she
+  gold=['A:Lisa']  predicted='a new woman'
+  ...isa for a divorce. Lisa pretended to be ill, and staged an elaborate scheme designed to demonstrate Valerie's true calculating ways. Though [[she]] succeeded in this, Grant and Lisa's lives continued to be complicated, this time by a new woman, Tina Cornell, who had a played a role in t...
+
+[confused with the other named person (A vs B)]
+  id=test-35  pronoun=her
+  gold=['B:Joyce']  predicted='Lisa'
+  ...ng women, Joyce now reentered Grant's life, pretending to be terminally ill. Though Lisa disputed Joyce's claims of illness, Grant believed [[her]] and the two became engaged....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-38  pronoun=his
+  gold=['B:Daniel Defoe']  predicted='Swedish writer'
+  ...lar Daniel Defoe (year between 1659 and 1661), (died 1731), English author, writer, journalist, spy and poet, probably while in hiding from [[his]] creditors....
+
+[chose some other NP (non-name / non-entity)]
+  id=test-39  pronoun=his
+  gold=['B:Michael Madden']  predicted='the American Civil War'
+  ...or Grove; erected by the Ancient Order of Hibernians. The first Irish American to receive the Medal was Michael Madden, who received it for [[his]] actions in the American Civil War...
+
+[confused with the other named person (A vs B)]
+  id=test-40  pronoun=he
+  gold=['A:Wiley']  predicted='Hoover'
+  ...r. He currently plays for the Auburn Tigers in the Southeastern Conference. Wiley attended Spain Park High School in Hoover, Alabama, where [[he]] averaged 27.1 points, 12.7 rebounds and 2.9 blocked shots as a junior in 2015-16, before moving to Florida, where he went to Calusa Prepara...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-42  pronoun=his
+  gold=['Neither']  predicted='1899 Jerry Miculek'
+  ...district attorney and state senator prior to his death in 1899 Jerry Miculek, American professional speed and competition shooter known for [[his]] 20 world records; resides in Princeton George Nattin, mayor of Bossier City, 1961-1973 Ford E. Stinson, Jr., retiring chief judge of the Lo...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-50  pronoun=her
+  gold=['Neither']  predicted="Dianna's"
+  ...in Lovato (1960--2013), Dallas Lovato (born February 4, 1988) and Demi Lovato (born August 20, 1992). De La Garza has faced bullying due to [[her]] weight and received threats online....
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-72  pronoun=she
+  gold=['Neither']  predicted='LAURA'
+  ...f the show's situations revolved. Her caption would change every episode and formed the title of the episode, such as ``and LAURA this week [[she]]'s on a diet'', ``This Week She Wants to Be a Singer'', ``This Week She Travels'', etc. The regular cast included Ken James as Mark, Gregory...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-83  pronoun=She
+  gold=['Neither']  predicted='Kat Ward'
+  ...via and Ian's friendship as she wrote ``I know that circumstances can make for strange friends, but Liv and Poor Ian get close very fast.'' [[She]] continued talking about Olivia's belief in Fitz's ability to save her writing ``Personally I think that Olivia's particular faith in her im...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-100  pronoun=Her
+  gold=['Neither']  predicted='The proper lady'
+  ...oovey published The proper lady and the woman writer: ideology as style in the works of Mary Wollstonecraft, Mary Shelley, and Jane Austen. [[Her]] book is based around the idea of a ``Proper Lady'' and she looks at the difficulties that these three important authors had in breaking fre...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-107  pronoun=He
+  gold=['Neither']  predicted='chief Jim Shooter'
+  ...d made up by Bereet. Marvel's then-editor-in-chief Jim Shooter considered this an insult to Mantlo, and Gerber's story was never published. [[He]] identified Howard's parents as Dave and Dotty, names that differ from the Mantlo stories, in which his parents are named Ronald and Henriet...
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-117  pronoun=him
+  gold=['Neither']  predicted='Amos'
+  ...ton had been commander of SPADS when Rowland was supposedly killed in a helicopter crash two years earlier. Because XIII's amnesia prevents [[him]] from identifying who sponsored the President's assassination, Amos lets him go....
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-121  pronoun=he
+  gold=['Neither']  predicted='Roger Williams'
+  ... Roger Williams returned from England with the charter and Chad Brown was the first one of the thirty-nine who signed that charter. In 1642 [[he]] was ordained the first settled pastor of the Baptist Church....
+
+[spurious prediction on a 'Neither' pronoun]
+  id=test-123  pronoun=She
+  gold=['Neither']  predicted='secretary'
+  ...eems to be a part of each interviewees lives (she is Bill's secretary, goes to the same salon as Mary and is one of Louise's art subjects). [[She]] is seen in the park with Policeman Mike and it is alluded that he is the father of her child and that the pair are dating in secret....
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-242  pronoun=his
+  gold=['B:James Schroeder']  predicted='Byron White'
+  ...ears before becoming United States Deputy Attorney General in 1961 and then a justice of the Supreme Court of the United States in 1962. In [[his]] memoir James Schroeder recounted that both he and his wife Pat Schroeder were interviewed for jobs at the firm by Jim Hoagland when the cou...
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-297  pronoun=his
+  gold=['A:Yung Carter']  predicted='Lionel Carter Jr.'
+  ...Lionel Carter Jr. (born July 8, 1992), better known as [[his]] stage name Yung Carter, is an American record producer from Anderson, South Carolina....
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-353  pronoun=she
+  gold=['B:Betty']  predicted='<none>'
+  ...At a popular bar frequented by fashion magazine staffers, Marc and Amanda show Betty how to mingle now that [[she]] has become well known among the elite....
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-477  pronoun=his
+  gold=['B:Brent']  predicted='the Rev. Sampson Kingsford'
+  ...y and deputy-lieutenant of the county. His mother was Susannah, third daughter of the Rev. Sampson Kingsford of Sturry, near Canterbury. In [[his]] early days Brent carried on the business of a miller, occupied for many years a seat on the council of the Canterbury corporation, and was ...
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-593  pronoun=her
+  gold=['A:Sanderson']  predicted='<none>'
+  ...ongress catalog includes more than 90 records of books by Sanderson (with multiple editions of some titles). The earliest were published in [[her]] mid-twenties: Grandma's Beach Surprise by Ilka List (G.P. Putnam's Sons) in 1975 and four including an edition of The Little Engine That Co...
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-678  pronoun=his
+  gold=['A:Pownall']  predicted='Francisco de Miranda'
+  ...European travels. He continued to write essays (new ones and revisions to older ones), and published an updated version of his 1755 map. In [[his]] later years Pownall was introduced to Francisco de Miranda, a Venezuelan colonial general who favored Latin American independence from Spai...
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-895  pronoun=his
+  gold=['B:Abd-el Kader']  predicted='<none>'
+  ...v*o de Carvalho (Rabo de Peixe, 3 November 1903 -- Ponta Delgada; 29 April 1991), poet, author, essayist and professor, who was notable for [[his]] biography of the life and published works of Antero de Quental, and a diverse literary collection under the pseudonym Abd-el Kader, as well...
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-1074  pronoun=her
+  gold=['B:Vikander']  predicted='the Academy Award'
+  ...Vancouver Film Critics Circle. In the same year, she portrayed Danish painter Gerda Wegener, the wife of transgender pioneer Lili Elbe. For [[her]] portrayal Vikander garnered the Academy Award for Best Supporting Actress, Screen Actors Guild Award for Outstanding Performance by a Femal...
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-1157  pronoun=her
+  gold=['B:Blokland']  predicted='the Chief Magistrate'
+  ... appointment, the Court for the first time had two females Judges, with Justice Judith Kelly being appointed in August 2009. At the time of [[her]] appointment Justice Blokland was the Chief Magistrate of the Northern Territory having been appointed firstly as a Magistrate in 2002 and t...
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-1268  pronoun=his
+  gold=['A:Woodward']  predicted='Sir Robert Robinson'
+  ...llan. Synthetic (+)-strychnine is also known. Racemic synthesises were published by Padwa in 2007 and in 2010 by Andrade and by Reissig. In [[his]] 1963 publication Woodward quoted Sir Robert Robinson who said for its molecular size it is the most complex substance known....
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-1415  pronoun=her
+  gold=['B:Stella']  predicted='<none>'
+  ...st and crew had ``far better things to do'' than gossip about Collins. He added that Collins is ``so very watchable'' and called Stella and [[her]] family ``exciting and intriguing''....
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-1466  pronoun=him
+  gold=['A:Jim Ross']  predicted='<none>'
+  ... the history of wrestling. The show was originally hosted by WWE commentator Jim Ross--with former interviewer Gene Okerlund filling in for [[him]] on a few occasions--until Okerlund took over hosting duties completely with the shows fourth panel....
+
+[gold antecedent not among extracted candidates (chunker / POS error)]
+  id=test-1556  pronoun=her
+  gold=['B:Palmer']  predicted='her friend Jessie MacLeod'
+  ...1954, Beneath the Southern Cross, Illustrated by Evelyn Walter, F.W. Cheshire. From the early 1950s until shortly before [[her]] death Palmer, with her friend Jessie MacLeod, wrote and published a set of innovative school textbooks on Australian History....
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-1837  pronoun=she
+  gold=['B:Becky G']  predicted='<none>'
+  ...Becky From The Block'' after the release of ``Becky From The Block'' by Becky G (the infamous Yellow Ranger in 2017's Power Rangers), which [[she]] covered as her first single as a solo artist....
+
+[no prediction (score below threshold / Hobbs found nothing)]
+  id=test-1948  pronoun=her
+  gold=['B:Gloria']  predicted='<none>'
+  ...ior on behalf of their mob bosses. Upstairs in the apartment, Jack and Jeri are frantic to persuade Gloria to take Phil (and the book) with [[her]]....
+

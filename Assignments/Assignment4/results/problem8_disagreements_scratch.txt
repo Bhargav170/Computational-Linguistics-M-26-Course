@@ -1,0 +1,242 @@
+Disagreements between LR (from scratch) and Hobbs (qualitative analysis)
+
+[LR (from scratch) right, Hobbs wrong] id=test-2 pronoun=him gold=['A:Alonso']
+  LR (from scratch)='Alonso'  Hobbs='coach Alfredo Di St*fano'
+  ...81 ``Nacional'' tournament (which River would eventually win), Alonso often clashed with then coach Alfredo Di St*fano (who seldom selected [[him]] for the first team and instead put younger players such as Carlos Daniel Tapia and Jose Maria Vieta in his position)....
+
+[LR (from scratch) right, Hobbs wrong] id=test-8 pronoun=her gold=['B:Jeni']
+  LR (from scratch)='Jeni'  Hobbs="Jeni's"
+  ...back to the cottage to set a trap to kill the monster, but the leprechaun tricks Sophie and Ben into striking Jeni with their axes, killing [[her]]....
+
+[LR (from scratch) right, Hobbs wrong] id=test-18 pronoun=her gold=['B:Jillian']
+  LR (from scratch)='Jillian'  Hobbs='Dunaway'
+  ...Neeson. Dunaway and Vereen were nominated for Golden Globe Awards, and Jillian and Burton were nominated for Emmy Awards. Bob Hope selected [[her]] to appear in six of his television specials, including two entertaining U.S. troops stationed in Beirut (1984) and Saudi Arabia (1991)....
+
+[LR (from scratch) right, Hobbs wrong] id=test-23 pronoun=he gold=['A:Chaucer']
+  LR (from scratch)='Chaucer'  Hobbs="Aeneas's"
+  ...inds a brass tablet recounting the Aeneid. Chaucer goes into much further detail during the story of Aeneas's betrayal of Dido, after which [[he]] lists other women in Greek mythology who were betrayed by their lovers, which led to their deaths....
+
+[Hobbs right, LR (from scratch) wrong] id=test-24 pronoun=He gold=['A:Jones']
+  LR (from scratch)='producer Chris Kimsey'  Hobbs='the late 1980s Jones'
+  ...udio producing a B side single ``This Is How A Road Gets Made'', before being hired to record the album Liberty with producer Chris Kimsey. [[He]] also produced the single ``Burning the Ground'' (a remix of Duran's greatest hits) for Duran Duran's compilation album....
+
+[LR (from scratch) right, Hobbs wrong] id=test-30 pronoun=his gold=['A:Arlo']
+  LR (from scratch)='Arlo'  Hobbs='an actor'
+  ...l scenes. This film, also called Alice's Restaurant, featured Arlo and several other figures in the song portraying themselves. The part of [[his]] father Woody Guthrie, who had died in 1967, was played by an actor, Joseph Boley;...
+
+[LR (from scratch) right, Hobbs wrong] id=test-39 pronoun=his gold=['B:Michael Madden']
+  LR (from scratch)='Michael Madden'  Hobbs='the American Civil War'
+  ...or Grove; erected by the Ancient Order of Hibernians. The first Irish American to receive the Medal was Michael Madden, who received it for [[his]] actions in the American Civil War...
+
+[LR (from scratch) right, Hobbs wrong] id=test-40 pronoun=he gold=['A:Wiley']
+  LR (from scratch)='Wiley'  Hobbs='Hoover'
+  ...r. He currently plays for the Auburn Tigers in the Southeastern Conference. Wiley attended Spain Park High School in Hoover, Alabama, where [[he]] averaged 27.1 points, 12.7 rebounds and 2.9 blocked shots as a junior in 2015-16, before moving to Florida, where he went to Calusa Prepara...
+
+[LR (from scratch) right, Hobbs wrong] id=test-41 pronoun=his gold=['B:McGuire']
+  LR (from scratch)='McGuire'  Hobbs='Scott'
+  ...o McGuire got close to a magician both men admired, Max Malini, and through clever use of his association with Malini got to Horowitz. With [[his]] knowledge of Scott, McGuire had leverage and a worth to the top cardmen....
+
+[LR (from scratch) right, Hobbs wrong] id=test-52 pronoun=her gold=['B:Sigourney Weaver']
+  LR (from scratch)='Sigourney Weaver'  Hobbs='the Mist'
+  ...n. Carr acted in a similar capacity during production of Gorillas in the Mist starring Sigourney Weaver and directed by Michael Apted, with [[her]] character in that film played by Julie Harris....
+
+[Hobbs right, LR (from scratch) wrong] id=test-55 pronoun=He gold=['A:Nikola Stojanovi*']
+  LR (from scratch)='Baron Benko'  Hobbs='Nikola Stojanovi*'
+  ... was the only one to approve new laws. Nikola Stojanovi*, a member of the Bosnian Serb National Organization (SNO), spoke with Baron Benko. [[He]] said that he and his fellow party members could not participate in the survey since they were invited as individuals, not as representative...
+
+[LR (from scratch) right, Hobbs wrong] id=test-58 pronoun=his gold=['B:Ryan']
+  LR (from scratch)='Ryan'  Hobbs='Schooley'
+  ...led Derek Schooley, the new head coach of RMU Mens Hockey Team. Schooley, formerly assistant coach for Air Force, had recruited Ryan before [[his]] decision to attend West Point and was more than happy to take Ryan on the team....
+
+[LR (from scratch) right, Hobbs wrong] id=test-59 pronoun=She gold=['B:Gerda']
+  LR (from scratch)="Gerda's"  Hobbs='Det Nye Teater'
+  ...nsen. She had her stage d*but at Det Nye Teater in Copenhagen in 1911, in the play Kongens hjerte, written by Barbra Ring (Gerda's mother). [[She]] played at the National Theatre from 1912 to 1961....
+
+[LR (from scratch) right, Hobbs wrong] id=test-63 pronoun=she gold=['A:Cooke']
+  LR (from scratch)="Cooke's"  Hobbs='Virginia Woolf'
+  ...Woolf (Scottish Review of Books, 2008) and of contemporary screenwriters such as Thomas Vinterberg (Manchester Evening News, 2004). In 2009 [[she]] was living in Berlin....
+
+[Hobbs right, LR (from scratch) wrong] id=test-65 pronoun=He gold=['A:Philippe Burty']
+  LR (from scratch)='<none>'  Hobbs='Philippe Burty'
+  ...Philippe Burty (6 February 1830 -- 3 June 1890) was a French art critic. [[He]] contributed to the popularization of Japonism and the revival of etching, supported the Impressionsts, and published the letters of Eug*ne ...
+
+[LR (from scratch) right, Hobbs wrong] id=test-75 pronoun=she gold=['B:Valeria']
+  LR (from scratch)='Valeria'  Hobbs='dancer'
+  ...o do casting, however cuendo started with rehearsals for the musical, Valeria made it clear to Rob Ashfford fantastic choreographer, dancer [[she]] was not as Chita Rivera, to which Ashfford utmost account .......
+
+[LR (from scratch) right, Hobbs wrong] id=test-76 pronoun=his gold=['B:Jack']
+  LR (from scratch)='Jack'  Hobbs='a man'
+  ... 1959) played in the NFL from 1981 to 1991, and Jimmy Kemp (born in 1971) played in the CFL from 1994 to 2002. Significantly for a man with [[his]] demanding schedule, Jack never missed one of their games as children or in college....
+
+[LR (from scratch) right, Hobbs wrong] id=test-78 pronoun=his gold=['A:Hooker']
+  LR (from scratch)='Hooker'  Hobbs='Phycologia Britannica'
+  ...) as one of 19 plant specimen collectors to whom Hooker is particularly indebted in the preface to his 1841 Manual of the British Algae. In [[his]] history of British seaweeds, Phycologia Britannica, Hooker lists an algae named after her by the botanist Robert Caspary, Schizosiphon Warr...
+
+[LR (from scratch) right, Hobbs wrong] id=test-82 pronoun=his gold=['B:Murphy']
+  LR (from scratch)='Murphy'  Hobbs='prime midfielder Nick Stevens'
+  ... 2. However, an injury to prime midfielder Nick Stevens after Round 3 saw Murphy attract the opposition's best taggers in most games. While [[his]] form remained solid, shaking the experienced taggers proved too big a challenge for the second year player and he finished outside the top ...
+
+[LR (from scratch) right, Hobbs wrong] id=test-98 pronoun=she gold=['A:Marina Scalafiotti']
+  LR (from scratch)='Marina Scalafiotti'  Hobbs='the Trio di Trieste'
+  ...aroque to contemporary music. Marina Scalafiotti starts studying piano in the Conservatorio G.Verdi of Turin with d`` Amelia Careggio. Once [[she]] obtained her diplom she continued her studies with Orazio Frugoni for the piano, with the Trio di Trieste for Chamber Music and with Giorgi...
+
+[LR (from scratch) right, Hobbs wrong] id=test-101 pronoun=His gold=['B:Busse']
+  LR (from scratch)='Busse'  Hobbs='Clark Gable'
+  ... 85 long years) along with Clark Gable and MGM's stable of stars and in the movie ``Lady Let's Dance'', in which Busse had a speaking part. [[His]] personal life wound up in gossip columns when he partied one night with a woman at the Hotsy Totsy Club and woke up married....
+
+[LR (from scratch) right, Hobbs wrong] id=test-102 pronoun=his gold=['B:Gallner']
+  LR (from scratch)='Gallner'  Hobbs='the January'
+  ...k Casablancas. Very smart, he is often bullied by his brother. After playing Bart Allen in the Smallville episode ``Run'', Gallner reprised [[his]] role on the January 18, 2007 episode ``Justice'' and the season 8 finale....
+
+[Hobbs right, LR (from scratch) wrong] id=test-104 pronoun=She gold=['A:Liza Maza']
+  LR (from scratch)='<none>'  Hobbs='Liza Maza'
+  ...Liza Maza (born 8 September 1957) is a Filipina activist who is the lead convenor of the National Anti-Poverty Commission. [[She]] was a member of the Philippine House of Representatives, representing the Gabriela Women's Party....
+
+[LR (from scratch) right, Hobbs wrong] id=test-120 pronoun=his gold=['A:Welles']
+  LR (from scratch)='Welles'  Hobbs='lifelong friend'
+  ...nd his time with the Gate Theatre in Dublin. Finding that he had few prospects despite his success in Ireland, Welles persuaded Roger Hill, [[his]] former teacher and lifelong friend, to collaborate with him on a biographical play about abolitionist John Brown and his efforts to organiz...
+
+[Hobbs right, LR (from scratch) wrong] id=test-137 pronoun=him gold=['A:Dave Sinclair']
+  LR (from scratch)='John Everett'  Hobbs='Dave Sinclair'
+  ...Others had been wounded. Dave Sinclair, the man suspected of killing John Everett, fled from Yellville. The Everett faction members trailed [[him]] and killed him the next day....
+
+[LR (from scratch) right, Hobbs wrong] id=test-139 pronoun=her gold=['A:Constantina']
+  LR (from scratch)='Constantina'  Hobbs='Sophia'
+  ...e first of the three ladies to die. Theophanes places her death in 593. Constantina seems to have enjoyed better relations with Sophia than [[her]] mother did....
+
+[LR (from scratch) right, Hobbs wrong] id=test-140 pronoun=he gold=['B:Stretford']
+  LR (from scratch)='Stretford'  Hobbs='2009 Stretford'
+  ...active also claimed it was entitled to *4.3 million from Rooney as the 20% commission payments on the contracts brokered by Stretford while [[he]] was at the firm....
+
+[Hobbs right, LR (from scratch) wrong] id=test-172 pronoun=his gold=['A:Lee Kong Chian']
+  LR (from scratch)='Tan Kah Kee'  Hobbs='Lee Kong Chian'
+  ... shortly before World War II. In 1934, Lee Kong Chian, son-in-law of Tan Kah Kee, became the chairman of the school's board and remained in [[his]] post until 1955....
+
+[LR (from scratch) right, Hobbs wrong] id=test-173 pronoun=his gold=['A:Smith']
+  LR (from scratch)='Smith'  Hobbs='the NWA'
+  ...ly Smith. His siblings were also wrestlers; his half-brother is Jake ``The Snake'' Roberts, and his younger sister is Rockin' Robin. Before [[his]] departure from the NWA, Smith had begun dating Tully Blanchard's valet Nickla Roberts, better known by the name Baby Doll....
+
+[LR (from scratch) right, Hobbs wrong] id=test-180 pronoun=his gold=["A:O'Neill"]
+  LR (from scratch)="O'Neill"  Hobbs='Marquette'
+  ... O'Neill was an assistant under Olson during Arizona's rise to national prominence in the 1980s, and used it as a launching board to attain [[his]] first major head coaching position at Marquette....
+
+[LR (from scratch) right, Hobbs wrong] id=test-184 pronoun=she gold=['A:Eliza Collins']
+  LR (from scratch)='Charlotte Eliza Collins'  Hobbs='a daughter'
+  ...t Collins, who was a Congregationalist minister, and his wife Charlotte Eliza Cox. After working for some years as a governess and teacher, [[she]] married Edward Tenney Bousfield (1829-1916) at Tetbury in 1853....
+
+[LR (from scratch) right, Hobbs wrong] id=test-186 pronoun=his gold=['B:Ferdinand Avenarius']
+  LR (from scratch)='Ferdinand Avenarius'  Hobbs='the philosopher Richard Avenarius'
+  ... the company in Paris, where he consorted with Heinrich Heine and Richard Wagner, the latter being the stepuncle of Ferdinand Avenarius and [[his]] brother, the philosopher Richard Avenarius....
+
+[LR (from scratch) right, Hobbs wrong] id=test-198 pronoun=his gold=['B:Nelson']
+  LR (from scratch)='Nelson'  Hobbs='Chatham'
+  ...n 1765. Sir Francis Drake learned his seamanship on the Medway; Sir John Hawkins founded a hospital in Chatham for seamen, and Nelson began [[his]] Navy service at Chatham at the age of 12....
+
+[LR (from scratch) right, Hobbs wrong] id=test-199 pronoun=her gold=['A:Peggy']
+  LR (from scratch)='Peggy'  Hobbs='Kelly'
+  ...ey star in a play together, but when Larry Storch gets into an accident, Al must step in to help his daughter. Peggy takes Marcy along with [[her]] to a bingo competition on the bad side of town....
+
+[LR (from scratch) right, Hobbs wrong] id=test-202 pronoun=he gold=['A:Vic Sotto']
+  LR (from scratch)='Vic Sotto'  Hobbs='Ritchie'
+  ...tchie D'Horsie (with BJMP personnel holding him). Vic Sotto said the decision to get Ritchie on the film was hard to make, considering that [[he]], Tito Sotto, and Joey de Leon have bailed him out several times over the years on drug charges but did not change his ways....
+
+[Hobbs right, LR (from scratch) wrong] id=test-209 pronoun=his gold=['A:James Best']
+  LR (from scratch)='Captain Stephen Jones'  Hobbs='James Best'
+  ...ollowing entry: James Best, who was under Indenture of Redemption to Captain Stephen Jones now cancelled in consideration of * 15, paid for [[his]] Passage from London bound a servant to David Rittenhouse of the City of Philadelphia & assigns three years to be found all necessaries....
+
+[Hobbs right, LR (from scratch) wrong] id=test-210 pronoun=she gold=['A:Padbury']
+  LR (from scratch)='the unfortunate Cathy Vespers'  Hobbs='1971 Padbury'
+  ... 1971 Padbury appeared in Piers Haggard 's cult British horror film Blood on Satan's Claw as the unfortunate Cathy Vespers. Coincidentally, [[she]] appeared alongside actor Anthony Ainley who a decade later would take the role of The Master in Doctor Who, including the above mentioned e...
+
+[LR (from scratch) right, Hobbs wrong] id=test-213 pronoun=She gold=['B:Elizabeth']
+  LR (from scratch)='Elizabeth'  Hobbs='Cotterill'
+  ...ized, and repeated prayers, psalms, chapters of the Bible, excerpts from collections of biblical ``places,'' literary texts, and sermons.'' [[She]] resorted to writing as an outlet from her depression due to the deaths of her mother and sister and debates with her father over her marria...
+
+[Hobbs right, LR (from scratch) wrong] id=test-239 pronoun=his gold=['A:Ashiq Q*rib']
+  LR (from scratch)='Mikhail Lermontov'  Hobbs='Ashiq Q*rib'
+  ...this major classical work. Ashiq Q*rib, Azeri epic, made famous by Mikhail Lermontov, is another major story of a wandering ashik who began [[his]] journeys with worldly love and attains wisdom by traveling and learning then achieving sainthood....
+
+[Hobbs right, LR (from scratch) wrong] id=test-241 pronoun=her gold=['A:Elizabeth Castelli']
+  LR (from scratch)='<none>'  Hobbs='Elizabeth Castelli'
+  ... too heavily on a selection of texts, like Josephus, taking them more or less at face value (which no scholar of the period would do). Near [[her]] conclusion, she writes:...
+
+[Hobbs right, LR (from scratch) wrong] id=test-244 pronoun=his gold=['A:Kolosci']
+  LR (from scratch)='fighter Matt Arroyo'  Hobbs='Kolosci'
+  ...ntion. In the semifinal round, fighter Matt Arroyo suffered a rib injury and elected to pull out of the competition. In a meeting to decide [[his]] replacement, Kolosci was the only fighter to express enthusiasm at the prospect of fighting Danzig and was granted the opportunity by UFC p...
+
+[Hobbs right, LR (from scratch) wrong] id=test-251 pronoun=his gold=['A:Lawrence Russel Brewer']
+  LR (from scratch)='James Byrd Jr.'  Hobbs='Lawrence Russel Brewer'
+  ...gang member convicted for the high-profile hate crime dragging death of James Byrd Jr., ordered a large last meal and did not eat it before [[his]] execution....
+
+[Hobbs right, LR (from scratch) wrong] id=test-293 pronoun=his gold=['A:Frederick']
+  LR (from scratch)='Henry'  Hobbs='Frederick'
+  ... the cathedral of Cosenza, in an antique Roman sarcophagus. Frederick, the only surviving son of Henry (VII), was named in the testament of [[his]] grandfather Frederick II, were the Emperor entrusted him with the Duchy of Austria, the Marquisate of Styria and 10,000 uncias....
+
+[Hobbs right, LR (from scratch) wrong] id=test-395 pronoun=She gold=['A:Katherine Bailess']
+  LR (from scratch)='<none>'  Hobbs='Katherine Bailess'
+  ...nown for playing the role of Erica Marsh on the CW 's hit show One Tree Hill, and Life and Death Brigade member Stephanie on Gilmore Girls. [[She]] also starred in the 2003 film From Justin to Kelly, playing the role of Alexa....
+
+[Hobbs right, LR (from scratch) wrong] id=test-432 pronoun=him gold=['A:Herdeg']
+  LR (from scratch)='Longstreet'  Hobbs='Herdeg'
+  ...ed only for test purposes. It is these tests that David is experiencing. Herdeg, meanwhile, is furious to learn that Longstreet has lied to [[him]], and packs to leave California, hoping to get far enough away from the experiment....
+
+[Hobbs right, LR (from scratch) wrong] id=test-441 pronoun=her gold=['B:Eleanor Roosevelt']
+  LR (from scratch)='Bess'  Hobbs='activist predecessor Eleanor Roosevelt'
+  ... the social season when her presence was expected. The contrast with Bess's activist predecessor Eleanor Roosevelt was considerable. Unlike [[her]], Bess held only one press conference after many requests from the media....
+
+[Hobbs right, LR (from scratch) wrong] id=test-463 pronoun=He gold=['A:Louis-Victor-L*on de Rochechouart']
+  LR (from scratch)='Louis'  Hobbs='Louis'
+  ...*chal de camp by Louis XVIII, incorporated into the company of black musketeers and on 29 August made a knight of the Ordre de Saint-Louis. [[He]] accompanied the king to Ghent during the Hundred Days and on their return on the Second Restoration he rose to chef d'*tat-major to the min...
+
+[Hobbs right, LR (from scratch) wrong] id=test-479 pronoun=he gold=['B:Clay']
+  LR (from scratch)='Josh'  Hobbs='Clay'
+  ... shun him. Tracey reveals that she was given the same offer but explicitly rejected it where Josh kept it open. Feeling betrayed about what [[he]] heard from Carol, Clay rushes off with Savannah's emotionally unstable pimp Trina (Jillian Bell) to party elsewhere, though Trina is more i...
+
+[Hobbs right, LR (from scratch) wrong] id=test-482 pronoun=his gold=['A:Thomas Wayne']
+  LR (from scratch)='Thomas'  Hobbs='Thomas Wayne'
+  ...ernate timeline is created where among other massive changes, Thomas Wayne rather than Bruce appears as Batman. Details after the events of [[his]] son's death remains ambiguous, but Thomas is shown to have Joe Chill's gun in the Batcave's trophy display, suggesting Thomas got his reven...
+
+[Hobbs right, LR (from scratch) wrong] id=test-483 pronoun=He gold=['A:Philip Stephens']
+  LR (from scratch)='Mark Thompson'  Hobbs='Philip Stephens'
+  ...hilip Stephens, one of the panellists, later accused the BBC's director-general, Mark Thompson, of misrepresenting the panel's conclusions. [[He]] further opined ``My sense is that BBC news reporting has also lost a once iron-clad commitment to objectivity and a necessary respect for t...
+
+[Hobbs right, LR (from scratch) wrong] id=test-514 pronoun=her gold=['A:Amanda Wingfield']
+  LR (from scratch)='Mintz'  Hobbs='Amanda Wingfield'
+  ... every stage in New Orleans as a mistress of ceremonies, songstress, lead in musical theatre, and dramatic actress. Mintz is best known for [[her]] portrayal of Amanda Wingfield in a production of Tennessee Williams' The Glass Menagerie, and Desiree in Stephen Sondheim/Hugh Wheeler's A ...
+
+[Hobbs right, LR (from scratch) wrong] id=test-584 pronoun=her gold=['B:Miranda']
+  LR (from scratch)='Coghill'  Hobbs='the point Miranda'
+  ...mance. Coghill felt the plot had dug up old history for the pair and also noted it as the point Miranda finally comes to a decision to live [[her]] life freely, stating: ``Miranda's hesitant at first, but comes to realise she only has one life to live, and it's time for her to live it.'...
+
+[Hobbs right, LR (from scratch) wrong] id=test-590 pronoun=He gold=['A:Roger Lambrecht']
+  LR (from scratch)='<none>'  Hobbs='Roger Lambrecht'
+  ...y 1916 in Sint-Joris-ten-Distel Belgium -- 4 August 1979 in Saint Pol de Leon, France) is a former Belgian professional road bicycle racer. [[He]] was professional from 1945 to 1954 where he won 18 races which included two stage wins in the 1948 and 1949 Tour de France as well as weari...
+
+[Hobbs right, LR (from scratch) wrong] id=test-602 pronoun=He gold=['A:Byron Erickson']
+  LR (from scratch)='Don Rosa'  Hobbs='Byron Erickson'
+  ...Byron Erickson, born February 3, 1951 in Tucson, Arizona, works at Egmont, and is Don Rosa 's editor. [[He]] started working in Another Rainbow Publishing in 1983, and when they received the license to publish Disney comics in the United States und...
+
+[Hobbs right, LR (from scratch) wrong] id=test-687 pronoun=he gold=['B:Sinopoli']
+  LR (from scratch)='The Maestro Myth Lebrecht'  Hobbs='Sinopoli'
+  ...(in Norman Lebrecht's book The Maestro Myth Lebrecht interviewed many players who performed under Sinopoli who insisted that as a conductor [[he]] was actually incompetent) while others praised the insightfulness of his often intellectual approach to works....
+
+[Hobbs right, LR (from scratch) wrong] id=test-708 pronoun=his gold=['A:Sutter']
+  LR (from scratch)='father Brent'  Hobbs='Sutter'
+  ... 2007 Super Series, an eight-game showdown between Canada and Russia's under-20 teams, where father Brent was head coach. Playing Game 7 in [[his]] hometown Red Deer, he scored a goal and was named player of the game....
+
+[Hobbs right, LR (from scratch) wrong] id=test-719 pronoun=she gold=['A:Kara']
+  LR (from scratch)='Kara'  Hobbs='school Kara'
+  ...nd Bendigo High School. After finishing school Kara became a teacher's assistant at Stuart Mill State School near St Arnaud, Victoria until [[she]] met and married William Stanley McGreevy (Known as Stan) in 1925....
+
+[Hobbs right, LR (from scratch) wrong] id=test-773 pronoun=his gold=['B:Fran*ois Lor*e']
+  LR (from scratch)="Fr*d*ric Triebert's"  Hobbs='Fran*ois Lor*e'
+  ... sold to the mass-maker Gautrot, itself purchased in 1884 by Couesnon. Fr*d*ric Triebert's last foreman, Fran*ois Lor*e (1835-1902), formed [[his]] own oboe making company in 1881, carrying on Triebert's work and tradition....
+
+[Hobbs right, LR (from scratch) wrong] id=test-794 pronoun=him gold=['A:Brownlow']
+  LR (from scratch)="Oliver's"  Hobbs='sceptical Mr Brownlow'
+  ... and a highly sceptical Mr Brownlow, of Oliver's whereabouts that results in her demise at the hands of Sykes. Her ghost continues to haunt [[him]] when he returns to London with Oliver, resulting in him choosing to hang himself in the sewers as a means of escaping the London crowds who...
+
+[Hobbs right, LR (from scratch) wrong] id=test-804 pronoun=She gold=['A:Eileen Roberts']
+  LR (from scratch)='Margaret'  Hobbs='Eileen Roberts'
+  ... Lewis, a writer/storyboard artist for the series) is a shy and timid mole who works at a local coffee shop, previously alongside Margaret. [[She]] has a crush on Rigby, but he initially found her annoying....
+

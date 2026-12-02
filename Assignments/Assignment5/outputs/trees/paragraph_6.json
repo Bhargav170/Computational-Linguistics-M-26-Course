@@ -1,0 +1,284 @@
+{
+  "paragraph_id": 6,
+  "original_text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. \"Smile at your wives,\" she told them. \"Smile at your husbands.\" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\" ",
+  "tree": {
+    "id": 31,
+    "start": 0,
+    "end": 447,
+    "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. \"Smile at your wives,\" she told them. \"Smile at your husbands.\" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 21,
+      "start": 0,
+      "end": 211,
+      "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. \"Smile at your wives,\" she told them. \"Smile at your husbands.\"",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 18,
+        "start": 0,
+        "end": 147,
+        "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families.",
+        "relation": "Temporal",
+        "nuclearity": "NN",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 84,
+          "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta,",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 17,
+          "start": 85,
+          "end": 147,
+          "text": "they asked her for some advice to take home to their families.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 1,
+            "start": 85,
+            "end": 115,
+            "text": "they asked her for some advice",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 2,
+            "start": 116,
+            "end": 147,
+            "text": "to take home to their families.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 20,
+        "start": 148,
+        "end": 211,
+        "text": "\"Smile at your wives,\" she told them. \"Smile at your husbands.\"",
+        "relation": "Contrast",
+        "nuclearity": "NN",
+        "left": {
+          "id": 19,
+          "start": 148,
+          "end": 185,
+          "text": "\"Smile at your wives,\" she told them.",
+          "relation": "Attribution",
+          "nuclearity": "NS",
+          "left": {
+            "id": 3,
+            "start": 148,
+            "end": 170,
+            "text": "\"Smile at your wives,\"",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 4,
+            "start": 171,
+            "end": 185,
+            "text": "she told them.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 5,
+          "start": 186,
+          "end": 211,
+          "text": "\"Smile at your husbands.\"",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      }
+    },
+    "right": {
+      "id": 30,
+      "start": 212,
+      "end": 447,
+      "text": "Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 25,
+        "start": 212,
+        "end": 332,
+        "text": "Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\"",
+        "relation": "Background",
+        "nuclearity": "SN",
+        "left": {
+          "id": 23,
+          "start": 212,
+          "end": 294,
+          "text": "Thinking that perhaps the counsel was simplistic, coming from an unmarried person,",
+          "relation": "Attribution",
+          "nuclearity": "SN",
+          "left": {
+            "id": 6,
+            "start": 212,
+            "end": 220,
+            "text": "Thinking",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 22,
+            "start": 221,
+            "end": 294,
+            "text": "that perhaps the counsel was simplistic, coming from an unmarried person,",
+            "relation": "Explanation",
+            "nuclearity": "NS",
+            "left": {
+              "id": 7,
+              "start": 221,
+              "end": 261,
+              "text": "that perhaps the counsel was simplistic,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 8,
+              "start": 262,
+              "end": 294,
+              "text": "coming from an unmarried person,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 24,
+          "start": 295,
+          "end": 332,
+          "text": "one of them asked, \"Are you married?\"",
+          "relation": "Attribution",
+          "nuclearity": "SN",
+          "left": {
+            "id": 9,
+            "start": 295,
+            "end": 313,
+            "text": "one of them asked,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 10,
+            "start": 314,
+            "end": 332,
+            "text": "\"Are you married?\"",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 29,
+        "start": 333,
+        "end": 447,
+        "text": "\"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+        "relation": "Temporal",
+        "nuclearity": "NN",
+        "left": {
+          "id": 26,
+          "start": 333,
+          "end": 371,
+          "text": "\"Yes,\" she replied, to their surprise,",
+          "relation": "Attribution",
+          "nuclearity": "NS",
+          "left": {
+            "id": 11,
+            "start": 333,
+            "end": 339,
+            "text": "\"Yes,\"",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 12,
+            "start": 340,
+            "end": 371,
+            "text": "she replied, to their surprise,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 28,
+          "start": 372,
+          "end": 447,
+          "text": "\"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+          "relation": "Temporal",
+          "nuclearity": "NS",
+          "left": {
+            "id": 13,
+            "start": 372,
+            "end": 373,
+            "text": "\"",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 27,
+            "start": 373,
+            "end": 447,
+            "text": "and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+            "relation": "Explanation",
+            "nuclearity": "NS",
+            "left": {
+              "id": 14,
+              "start": 373,
+              "end": 420,
+              "text": "and I find it hard sometimes to smile at Jesus.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 15,
+              "start": 421,
+              "end": 447,
+              "text": "He can be very demanding.\"",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

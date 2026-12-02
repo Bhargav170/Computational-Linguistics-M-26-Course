@@ -1,0 +1,215 @@
+﻿paragraph_id,node_id,parent_id,depth,is_leaf,start,end,relation,nuclearity,text
+1,23,,0,False,0,508,Explanation,NS,"I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause. Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job. Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years."
+1,13,23,1,False,0,107,Attribution,SN,I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause.
+1,0,13,2,True,0,15,elementary,,I don't believe
+1,1,13,2,True,16,107,elementary,,that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause.
+1,22,23,1,False,108,508,Contrast,NN,"Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job. Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years."
+1,18,22,2,False,108,318,Explanation,NS,"Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job."
+1,15,18,3,False,108,189,Contrast,SN,"Tempting as it may be, we shouldn't embrace every popular issue that comes along."
+1,2,15,4,True,108,130,elementary,,"Tempting as it may be,"
+1,14,15,4,False,131,189,Elaboration,NS,we shouldn't embrace every popular issue that comes along.
+1,3,14,5,True,131,171,elementary,,we shouldn't embrace every popular issue
+1,4,14,5,True,172,189,elementary,,that comes along.
+1,17,18,3,False,190,318,Background,SN,"When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job."
+1,5,17,4,True,190,204,elementary,,"When we do so,"
+1,16,17,4,False,205,318,Elaboration,NS,"we use precious, limited resources where other players with superior resources are already doing an adequate job."
+1,6,16,5,True,205,239,elementary,,"we use precious, limited resources"
+1,7,16,5,True,240,318,elementary,,where other players with superior resources are already doing an adequate job.
+1,21,22,2,False,319,508,Attribution,SN,"Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years."
+1,8,21,3,True,319,334,elementary,,"Rather, I think"
+1,20,21,3,False,335,508,Condition,NS,"we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years."
+1,9,20,4,True,335,373,elementary,,we will be stronger and more effective
+1,19,20,4,False,374,508,Elaboration,NS,"if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years."
+1,10,19,5,True,374,457,elementary,,"if we stick to those issues of governmental structure and process, broadly defined,"
+1,11,19,5,True,458,508,elementary,,that have formed the core of our agenda for years.
+2,23,,0,False,0,575,Elaboration,NS,"As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts. Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects."
+2,14,23,1,False,0,145,Background,SN,"As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts."
+2,0,14,2,True,0,37,elementary,,"As your floppy drive writes or reads,"
+2,13,14,2,False,38,145,Elaboration,NS,"a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts."
+2,1,13,3,True,38,76,elementary,,a Syncom diskette is working four ways
+2,2,13,3,True,77,145,elementary,,"to keep loose particles and dust from causing soft errors, dropouts."
+2,22,23,1,False,146,575,Joint,NN,"Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects."
+2,15,22,2,False,146,287,Temporal,NS,"Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time."
+2,3,15,3,True,146,248,elementary,,"Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head,"
+2,4,15,3,True,249,287,elementary,,while lubricating it at the same time.
+2,21,22,2,False,288,575,Joint,NN,"A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects."
+2,16,21,3,False,288,372,Temporal,NS,A carbon additive drains away static electricity before it can attract dust or lint.
+2,5,16,4,True,288,336,elementary,,A carbon additive drains away static electricity
+2,6,16,4,True,337,372,elementary,,before it can attract dust or lint.
+2,20,21,3,False,373,575,Joint,NN,"Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects."
+2,7,20,4,True,373,447,elementary,,Strong binders hold the signal-carrying oxides tightly within the coating.
+2,19,20,4,False,448,575,same-unit,NN,"And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects."
+2,17,19,5,False,448,514,Background,NS,"And the non-woven jacket liner, more than just wiping the surface,"
+2,8,17,6,True,448,479,elementary,,"And the non-woven jacket liner,"
+2,9,17,6,True,480,514,elementary,,"more than just wiping the surface,"
+2,18,19,5,False,515,575,Elaboration,NS,provides thousands of tiny pockets to keep what it collects.
+2,10,18,6,True,515,549,elementary,,provides thousands of tiny pockets
+2,11,18,6,True,550,575,elementary,,to keep what it collects.
+3,21,,0,False,0,508,Elaboration,NS,"To create your own ""Victorian"" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors. Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus."
+3,12,21,1,False,0,133,Manner-Means,NS,"To create your own ""Victorian"" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors."
+3,0,12,2,True,0,50,elementary,,"To create your own ""Victorian"" bouquet of flowers,"
+3,1,12,2,True,51,133,elementary,,"choose varying shapes, sizes and forms, besides a variety of complementary colors."
+3,20,21,1,False,134,508,Joint,NN,"Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus."
+3,16,20,2,False,134,262,same-unit,NN,Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.
+3,13,16,3,False,134,155,Elaboration,NS,Plants that grow tall
+3,2,13,4,True,134,140,elementary,,Plants
+3,3,13,4,True,141,155,elementary,,that grow tall
+3,15,16,3,False,156,262,Joint,NN,should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.
+3,4,15,4,True,156,192,elementary,,should be surrounded by smaller ones
+3,14,15,4,False,193,262,Elaboration,NS,and filled with others that tumble over the side of a hanging basket.
+3,5,14,5,True,193,215,elementary,,and filled with others
+3,6,14,5,True,216,262,elementary,,that tumble over the side of a hanging basket.
+3,19,20,2,False,263,508,Elaboration,NS,"Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus."
+3,7,19,3,True,263,311,elementary,,Leaf textures and colors will also be important.
+3,18,19,3,False,312,508,same-unit,NN,"There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus."
+3,17,18,4,False,312,423,Elaboration,NS,"There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above,"
+3,8,17,5,True,312,397,elementary,,"There is the silver-white foliage of dusty miller, the feathery threads of lotus vine"
+3,9,17,5,True,398,423,elementary,,"floating down from above,"
+3,10,18,4,True,424,508,elementary,,"the deep greens, or chartreuse, even the widely varied foliage colors of the coleus."
+4,17,,0,False,0,331,Elaboration,NS,"The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness."
+4,13,17,1,False,0,138,same-unit,NN,"The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie."
+4,10,13,2,False,0,26,Elaboration,NS,The people waiting in line
+4,0,10,3,True,0,10,elementary,,The people
+4,1,10,3,True,11,26,elementary,,waiting in line
+4,12,13,2,False,27,138,Elaboration,NS,"carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie."
+4,2,12,3,True,27,69,elementary,,"carried a message, a refutation, of claims"
+4,11,12,3,False,70,138,Condition,NS,that the jobless could be employed if only they showed enough moxie.
+4,3,11,4,True,70,104,elementary,,that the jobless could be employed
+4,4,11,4,True,105,138,elementary,,if only they showed enough moxie.
+4,16,17,1,False,139,331,Contrast,SN,"Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness."
+4,5,16,2,True,139,165,elementary,,"Every rule has exceptions,"
+4,15,16,2,False,166,331,same-unit,NN,"but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness."
+4,14,15,3,False,166,289,Elaboration,NS,but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck
+4,6,14,4,True,166,244,elementary,,but the tragic and too-common tableaux of hundreds or even thousands of people
+4,7,14,4,True,245,289,elementary,,snake-lining up for any task with a paycheck
+4,8,15,3,True,290,331,elementary,,"illustrates a lack of jobs, not laziness."
+5,27,,0,False,0,442,Elaboration,NS,"While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the ""you talk kinda funny"" conversation. We say ""to-mah-to"" and Arizonans say ""to-may-to."" We call the hood of a car a ""bonnet"" and the trunk a boot. Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, ""What would you call that in England?"" ""Ostentatious,"" my wife replied."
+5,20,27,1,False,0,275,Elaboration,NS,"While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the ""you talk kinda funny"" conversation. We say ""to-mah-to"" and Arizonans say ""to-may-to."" We call the hood of a car a ""bonnet"" and the trunk a boot."
+5,19,20,2,False,0,216,Background,SN,"While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the ""you talk kinda funny"" conversation. We say ""to-mah-to"" and Arizonans say ""to-may-to."""
+5,0,19,3,True,0,60,elementary,,"While looking over a Scottsdale, Ariz., model house one day,"
+5,18,19,3,False,61,216,Elaboration,NS,"my wife was amused by the real-estate agents, who engaged her in the ""you talk kinda funny"" conversation. We say ""to-mah-to"" and Arizonans say ""to-may-to."""
+5,1,18,4,True,61,106,elementary,,"my wife was amused by the real-estate agents,"
+5,17,18,4,False,107,216,Elaboration,NS,"who engaged her in the ""you talk kinda funny"" conversation. We say ""to-mah-to"" and Arizonans say ""to-may-to."""
+5,2,17,5,True,107,166,elementary,,"who engaged her in the ""you talk kinda funny"" conversation."
+5,16,17,5,False,167,216,Contrast,NN,"We say ""to-mah-to"" and Arizonans say ""to-may-to."""
+5,15,16,6,False,167,185,Attribution,SN,"We say ""to-mah-to"""
+5,3,15,7,True,167,173,elementary,,We say
+5,4,15,7,True,174,185,elementary,,"""to-mah-to"""
+5,5,16,6,True,186,216,elementary,,"and Arizonans say ""to-may-to."""
+5,6,20,2,True,217,275,elementary,,"We call the hood of a car a ""bonnet"" and the trunk a boot."
+5,26,27,1,False,276,442,same-unit,NN,"Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, ""What would you call that in England?"" ""Ostentatious,"" my wife replied."
+5,7,26,2,True,276,281,elementary,,"Then,"
+5,25,26,2,False,282,442,Background,SN,"as my wife entered the dining room, one agent pointed to a massive chandelier and asked, ""What would you call that in England?"" ""Ostentatious,"" my wife replied."
+5,8,25,3,True,282,317,elementary,,"as my wife entered the dining room,"
+5,24,25,3,False,318,442,Temporal,NN,"one agent pointed to a massive chandelier and asked, ""What would you call that in England?"" ""Ostentatious,"" my wife replied."
+5,9,24,4,True,318,359,elementary,,one agent pointed to a massive chandelier
+5,23,24,4,False,360,442,Elaboration,NS,"and asked, ""What would you call that in England?"" ""Ostentatious,"" my wife replied."
+5,21,23,5,False,360,409,Attribution,SN,"and asked, ""What would you call that in England?"""
+5,10,21,6,True,360,370,elementary,,"and asked,"
+5,11,21,6,True,371,409,elementary,,"""What would you call that in England?"""
+5,22,23,5,False,410,442,Attribution,NS,"""Ostentatious,"" my wife replied."
+5,12,22,6,True,410,425,elementary,,"""Ostentatious,"""
+5,13,22,6,True,426,442,elementary,,my wife replied.
+6,31,,0,False,0,447,Elaboration,NS,"When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. ""Smile at your wives,"" she told them. ""Smile at your husbands."" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, ""Are you married?"" ""Yes,"" she replied, to their surprise, ""and I find it hard sometimes to smile at Jesus. He can be very demanding."""
+6,21,31,1,False,0,211,Elaboration,NS,"When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. ""Smile at your wives,"" she told them. ""Smile at your husbands."""
+6,18,21,2,False,0,147,Temporal,NN,"When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families."
+6,0,18,3,True,0,84,elementary,,"When a group of Americans, many in the teaching profession, visited her in Calcutta,"
+6,17,18,3,False,85,147,Elaboration,NS,they asked her for some advice to take home to their families.
+6,1,17,4,True,85,115,elementary,,they asked her for some advice
+6,2,17,4,True,116,147,elementary,,to take home to their families.
+6,20,21,2,False,148,211,Contrast,NN,"""Smile at your wives,"" she told them. ""Smile at your husbands."""
+6,19,20,3,False,148,185,Attribution,NS,"""Smile at your wives,"" she told them."
+6,3,19,4,True,148,170,elementary,,"""Smile at your wives,"""
+6,4,19,4,True,171,185,elementary,,she told them.
+6,5,20,3,True,186,211,elementary,,"""Smile at your husbands."""
+6,30,31,1,False,212,447,Elaboration,NS,"Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, ""Are you married?"" ""Yes,"" she replied, to their surprise, ""and I find it hard sometimes to smile at Jesus. He can be very demanding."""
+6,25,30,2,False,212,332,Background,SN,"Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, ""Are you married?"""
+6,23,25,3,False,212,294,Attribution,SN,"Thinking that perhaps the counsel was simplistic, coming from an unmarried person,"
+6,6,23,4,True,212,220,elementary,,Thinking
+6,22,23,4,False,221,294,Explanation,NS,"that perhaps the counsel was simplistic, coming from an unmarried person,"
+6,7,22,5,True,221,261,elementary,,"that perhaps the counsel was simplistic,"
+6,8,22,5,True,262,294,elementary,,"coming from an unmarried person,"
+6,24,25,3,False,295,332,Attribution,SN,"one of them asked, ""Are you married?"""
+6,9,24,4,True,295,313,elementary,,"one of them asked,"
+6,10,24,4,True,314,332,elementary,,"""Are you married?"""
+6,29,30,2,False,333,447,Temporal,NN,"""Yes,"" she replied, to their surprise, ""and I find it hard sometimes to smile at Jesus. He can be very demanding."""
+6,26,29,3,False,333,371,Attribution,NS,"""Yes,"" she replied, to their surprise,"
+6,11,26,4,True,333,339,elementary,,"""Yes,"""
+6,12,26,4,True,340,371,elementary,,"she replied, to their surprise,"
+6,28,29,3,False,372,447,Temporal,NS,"""and I find it hard sometimes to smile at Jesus. He can be very demanding."""
+6,13,28,4,True,372,373,elementary,,""""
+6,27,28,4,False,373,447,Explanation,NS,"and I find it hard sometimes to smile at Jesus. He can be very demanding."""
+6,14,27,5,True,373,420,elementary,,and I find it hard sometimes to smile at Jesus.
+6,15,27,5,True,421,447,elementary,,"He can be very demanding."""
+7,13,,0,False,0,446,Elaboration,NS,"ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders."
+7,12,13,1,False,0,294,Elaboration,NS,"ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes."
+7,10,12,2,False,0,173,same-unit,NN,"ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities."
+7,8,10,3,False,0,89,Elaboration,NS,"ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research,"
+7,0,8,4,True,0,29,elementary,,"ZPG's 1985 Urban Stress Test,"
+7,1,8,4,True,30,89,elementary,,"created after months of persistent and exhaustive research,"
+7,9,10,3,False,90,173,Elaboration,NS,is the nation's first survey of how population-linked pressures affect U.S. cities.
+7,2,9,4,True,90,118,elementary,,is the nation's first survey
+7,3,9,4,True,119,173,elementary,,of how population-linked pressures affect U.S. cities.
+7,11,12,2,False,174,294,Elaboration,NS,It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.
+7,4,11,3,True,174,223,elementary,,It ranks 184 urban areas on 11 different criteria
+7,5,11,3,True,224,294,elementary,,ranging from crowding and birth rates to air quality and toxic wastes.
+7,6,13,1,True,295,446,elementary,,"The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders."
+8,15,,0,False,0,524,Joint,NN,"Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves. The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater."
+8,9,15,1,False,0,167,Elaboration,NS,"Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves."
+8,0,9,2,True,0,105,elementary,,"Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists"
+8,1,9,2,True,106,167,elementary,,who have painstakingly excavated remains of ships themselves.
+8,14,15,1,False,168,524,Explanation,NS,"The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater."
+8,2,14,2,True,168,243,elementary,,The contents of shipwrecks are an equally valuable archaeological resource.
+8,13,14,2,False,244,524,Elaboration,NS,"Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater."
+8,10,13,3,False,244,410,Explanation,SN,"Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site."
+8,3,10,4,True,244,307,elementary,,"Since the objects in a wreck represent a single moment in time,"
+8,4,10,4,True,308,410,elementary,,they provide better chronological information than even the most carefully excavated terrestrial site.
+8,12,13,3,False,411,524,same-unit,NN,"Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater."
+8,11,12,4,False,411,492,Elaboration,NS,"Moreover, perishable items such as foodstuffs, which do not survive well on land,"
+8,5,11,5,True,411,457,elementary,,"Moreover, perishable items such as foodstuffs,"
+8,6,11,5,True,458,492,elementary,,"which do not survive well on land,"
+8,7,12,4,True,493,524,elementary,,are often preserved underwater.
+9,17,,0,False,0,400,Elaboration,NS,"In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: ""If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own."""
+9,0,17,1,True,0,100,elementary,,"In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight."
+9,16,17,1,False,101,400,Elaboration,NS,"She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: ""If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own."""
+9,11,16,2,False,101,226,Temporal,NN,"She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth."
+9,1,11,3,True,101,149,elementary,,"She had been practicing a maneuver at 5,000 feet"
+9,10,11,3,False,150,226,Temporal,NN,when she lost control and her Cessna 150 began spinning wildly toward earth.
+9,2,10,4,True,150,171,elementary,,when she lost control
+9,3,10,4,True,172,226,elementary,,and her Cessna 150 began spinning wildly toward earth.
+9,15,16,2,False,227,400,Elaboration,NS,"After several seconds of panic, she recalled her instructor's words: ""If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own."""
+9,13,15,3,False,227,369,Elaboration,NS,"After several seconds of panic, she recalled her instructor's words: ""If you ever go into a spin in a Cessna 150, just let go of the controls."
+9,4,13,4,True,227,295,elementary,,"After several seconds of panic, she recalled her instructor's words:"
+9,12,13,4,False,296,369,Condition,SN,"""If you ever go into a spin in a Cessna 150, just let go of the controls."
+9,5,12,5,True,296,340,elementary,,"""If you ever go into a spin in a Cessna 150,"
+9,6,12,5,True,341,369,elementary,,just let go of the controls.
+9,14,15,3,False,370,400,Enablement,NS,"It's built to fly on its own."""
+9,7,14,4,True,370,380,elementary,,It's built
+9,8,14,4,True,381,400,elementary,,"to fly on its own."""
+10,27,,0,False,0,572,Elaboration,NS,"This paper is part of an effort to relate various accounts. It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform."
+10,15,27,1,False,0,59,Elaboration,NS,This paper is part of an effort to relate various accounts.
+10,0,15,2,True,0,31,elementary,,This paper is part of an effort
+10,1,15,2,True,32,59,elementary,,to relate various accounts.
+10,26,27,1,False,60,572,Elaboration,NS,"It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform."
+10,17,26,2,False,60,187,Elaboration,NS,It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics.
+10,16,17,3,False,60,133,Elaboration,NS,It is the first in a pair of papers that compare two particular accounts:
+10,2,16,4,True,60,95,elementary,,It is the first in a pair of papers
+10,3,16,4,True,96,133,elementary,,that compare two particular accounts:
+10,4,17,3,True,134,187,elementary,,Rhetorical Structure Theory and Systemic Linguistics.
+10,25,26,2,False,188,572,Elaboration,NS,"Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform."
+10,22,25,3,False,188,433,Contrast,NN,"Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s."
+10,20,22,4,False,188,336,same-unit,NN,"Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts."
+10,18,20,5,False,188,246,Elaboration,NS,"Rhetorical Structure Theory, initially formulated in 1983,"
+10,5,18,6,True,188,216,elementary,,"Rhetorical Structure Theory,"
+10,6,18,6,True,217,246,elementary,,"initially formulated in 1983,"
+10,19,20,5,False,247,336,Elaboration,NS,describes texts in terms of functionally-defined relations that hold between their parts.
+10,7,19,6,True,247,305,elementary,,describes texts in terms of functionally-defined relations
+10,8,19,6,True,306,336,elementary,,that hold between their parts.
+10,21,22,4,False,337,433,Elaboration,NS,Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.
+10,9,21,5,True,337,403,elementary,,Systemic Linguistics is a much more comprehensive view of language
+10,10,21,5,True,404,433,elementary,,initiated in the early 1960s.
+10,24,25,3,False,434,572,Contrast,SN,"Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform."
+10,11,24,4,True,434,474,elementary,,"Where the two approaches are comparable,"
+10,23,24,4,False,475,572,Elaboration,NS,Systemic Linguistics describes texts in terms of categories of processes which the texts perform.
+10,12,23,5,True,475,547,elementary,,Systemic Linguistics describes texts in terms of categories of processes
+10,13,23,5,True,548,572,elementary,,which the texts perform.

@@ -1,0 +1,415 @@
+{
+  "evaluation_note": "Gold key sentence indices are manual annotations encoded in make_summaries.py. Sentence-level metrics evaluate extraction. Unigram-overlap metrics compare summary text with gold key sentences and are not semantic accuracy.",
+  "paragraph_count": 10,
+  "rule_based_micro_sentence_level": {
+    "accuracy": 0.5526,
+    "precision": 0.85,
+    "recall": 0.5484,
+    "f1": 0.6667,
+    "TP": 17,
+    "FP": 3,
+    "FN": 14,
+    "TN": 4
+  },
+  "rule_based_macro_sentence_level": {
+    "accuracy": 0.585,
+    "precision": 0.85,
+    "recall": 0.5983,
+    "f1": 0.6838
+  },
+  "rule_based_macro_unigram_overlap_f1": 0.6819,
+  "baseline_macro_unigram_overlap_f1": 0.3947,
+  "per_paragraph": [
+    {
+      "paragraph_id": 1,
+      "gold_key_sentence_indices": [
+        1,
+        4
+      ],
+      "predicted_sentence_indices": [
+        1,
+        3
+      ],
+      "rule_based_sentence_level": {
+        "TP": 1,
+        "FP": 1,
+        "FN": 1,
+        "TN": 1,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 0.5128,
+        "unigram_overlap_recall": 0.3922,
+        "unigram_overlap_f1": 0.4444,
+        "overlap_tokens": 20,
+        "summary_token_count": 39,
+        "reference_token_count": 51
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.4762,
+        "unigram_overlap_recall": 0.3922,
+        "unigram_overlap_f1": 0.4301,
+        "overlap_tokens": 20,
+        "summary_token_count": 42,
+        "reference_token_count": 51
+      },
+      "reference_key_sentences": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause. Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years."
+    },
+    {
+      "paragraph_id": 2,
+      "gold_key_sentence_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "predicted_sentence_indices": [
+        2,
+        4
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 3,
+        "TN": 0,
+        "accuracy": 0.4,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 0.3646,
+        "unigram_overlap_f1": 0.5344,
+        "overlap_tokens": 35,
+        "summary_token_count": 35,
+        "reference_token_count": 96
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.6579,
+        "unigram_overlap_recall": 0.2604,
+        "unigram_overlap_f1": 0.3731,
+        "overlap_tokens": 25,
+        "summary_token_count": 38,
+        "reference_token_count": 96
+      },
+      "reference_key_sentences": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts. Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects."
+    },
+    {
+      "paragraph_id": 3,
+      "gold_key_sentence_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "predicted_sentence_indices": [
+        3,
+        4
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 2,
+        "TN": 0,
+        "accuracy": 0.5,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 0.4881,
+        "unigram_overlap_f1": 0.656,
+        "overlap_tokens": 41,
+        "summary_token_count": 41,
+        "reference_token_count": 84
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.6154,
+        "unigram_overlap_recall": 0.2857,
+        "unigram_overlap_f1": 0.3902,
+        "overlap_tokens": 24,
+        "summary_token_count": 39,
+        "reference_token_count": 84
+      },
+      "reference_key_sentences": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors. Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus."
+    },
+    {
+      "paragraph_id": 4,
+      "gold_key_sentence_indices": [
+        1,
+        2
+      ],
+      "predicted_sentence_indices": [
+        1,
+        2
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 0,
+        "TN": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 1.0,
+        "unigram_overlap_f1": 1.0,
+        "overlap_tokens": 58,
+        "summary_token_count": 58,
+        "reference_token_count": 58
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.3704,
+        "unigram_overlap_recall": 0.1724,
+        "unigram_overlap_f1": 0.2353,
+        "overlap_tokens": 10,
+        "summary_token_count": 27,
+        "reference_token_count": 58
+      },
+      "reference_key_sentences": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness."
+    },
+    {
+      "paragraph_id": 5,
+      "gold_key_sentence_indices": [
+        1,
+        4
+      ],
+      "predicted_sentence_indices": [
+        1,
+        2
+      ],
+      "rule_based_sentence_level": {
+        "TP": 1,
+        "FP": 1,
+        "FN": 1,
+        "TN": 0,
+        "accuracy": 0.3333,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 0.537,
+        "unigram_overlap_recall": 1.0,
+        "unigram_overlap_f1": 0.6988,
+        "overlap_tokens": 29,
+        "summary_token_count": 54,
+        "reference_token_count": 29
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.2778,
+        "unigram_overlap_recall": 0.3448,
+        "unigram_overlap_f1": 0.3077,
+        "overlap_tokens": 10,
+        "summary_token_count": 36,
+        "reference_token_count": 29
+      },
+      "reference_key_sentences": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation."
+    },
+    {
+      "paragraph_id": 6,
+      "gold_key_sentence_indices": [
+        1,
+        4
+      ],
+      "predicted_sentence_indices": [
+        1,
+        4
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 0,
+        "TN": 2,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 1.0,
+        "unigram_overlap_f1": 1.0,
+        "overlap_tokens": 31,
+        "summary_token_count": 31,
+        "reference_token_count": 31
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.3778,
+        "unigram_overlap_recall": 0.5484,
+        "unigram_overlap_f1": 0.4474,
+        "overlap_tokens": 17,
+        "summary_token_count": 45,
+        "reference_token_count": 31
+      },
+      "reference_key_sentences": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. He can be very demanding.\""
+    },
+    {
+      "paragraph_id": 7,
+      "gold_key_sentence_indices": [
+        1,
+        2,
+        3
+      ],
+      "predicted_sentence_indices": [
+        2,
+        3
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 1,
+        "TN": 0,
+        "accuracy": 0.6667,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 0.6027,
+        "unigram_overlap_f1": 0.7521,
+        "overlap_tokens": 44,
+        "summary_token_count": 44,
+        "reference_token_count": 73
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.85,
+        "unigram_overlap_recall": 0.4658,
+        "unigram_overlap_f1": 0.6018,
+        "overlap_tokens": 34,
+        "summary_token_count": 40,
+        "reference_token_count": 73
+      },
+      "reference_key_sentences": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders."
+    },
+    {
+      "paragraph_id": 8,
+      "gold_key_sentence_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "predicted_sentence_indices": [
+        2,
+        3
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 2,
+        "TN": 0,
+        "accuracy": 0.5,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 0.4667,
+        "unigram_overlap_f1": 0.6364,
+        "overlap_tokens": 35,
+        "summary_token_count": 35,
+        "reference_token_count": 75
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.4848,
+        "unigram_overlap_recall": 0.2133,
+        "unigram_overlap_f1": 0.2963,
+        "overlap_tokens": 16,
+        "summary_token_count": 33,
+        "reference_token_count": 75
+      },
+      "reference_key_sentences": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves. The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater."
+    },
+    {
+      "paragraph_id": 9,
+      "gold_key_sentence_indices": [
+        1,
+        2,
+        3
+      ],
+      "predicted_sentence_indices": [
+        1,
+        2
+      ],
+      "rule_based_sentence_level": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 1,
+        "TN": 1,
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 1.0,
+        "unigram_overlap_recall": 0.5882,
+        "unigram_overlap_f1": 0.7407,
+        "overlap_tokens": 40,
+        "summary_token_count": 40,
+        "reference_token_count": 68
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.5952,
+        "unigram_overlap_recall": 0.3676,
+        "unigram_overlap_f1": 0.4545,
+        "overlap_tokens": 25,
+        "summary_token_count": 42,
+        "reference_token_count": 68
+      },
+      "reference_key_sentences": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls."
+    },
+    {
+      "paragraph_id": 10,
+      "gold_key_sentence_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "predicted_sentence_indices": [
+        1,
+        4
+      ],
+      "rule_based_sentence_level": {
+        "TP": 1,
+        "FP": 1,
+        "FN": 3,
+        "TN": 0,
+        "accuracy": 0.2,
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333
+      },
+      "rule_based_unigram_overlap": {
+        "unigram_overlap_precision": 0.6923,
+        "unigram_overlap_recall": 0.24,
+        "unigram_overlap_f1": 0.3564,
+        "overlap_tokens": 18,
+        "summary_token_count": 26,
+        "reference_token_count": 75
+      },
+      "baseline_unigram_overlap": {
+        "unigram_overlap_precision": 0.6216,
+        "unigram_overlap_recall": 0.3067,
+        "unigram_overlap_f1": 0.4107,
+        "overlap_tokens": 23,
+        "summary_token_count": 37,
+        "reference_token_count": 75
+      },
+      "reference_key_sentences": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform."
+    }
+  ]
+}

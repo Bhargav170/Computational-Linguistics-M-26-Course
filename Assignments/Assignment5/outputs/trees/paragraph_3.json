@@ -1,0 +1,194 @@
+{
+  "paragraph_id": 3,
+  "original_text": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors. Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+  "tree": {
+    "id": 21,
+    "start": 0,
+    "end": 508,
+    "text": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors. Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+    "relation": "Elaboration",
+    "nuclearity": "NS",
+    "left": {
+      "id": 12,
+      "start": 0,
+      "end": 133,
+      "text": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors.",
+      "relation": "Manner-Means",
+      "nuclearity": "NS",
+      "left": {
+        "id": 0,
+        "start": 0,
+        "end": 50,
+        "text": "To create your own \"Victorian\" bouquet of flowers,",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 1,
+        "start": 51,
+        "end": 133,
+        "text": "choose varying shapes, sizes and forms, besides a variety of complementary colors.",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      }
+    },
+    "right": {
+      "id": 20,
+      "start": 134,
+      "end": 508,
+      "text": "Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+      "relation": "Joint",
+      "nuclearity": "NN",
+      "left": {
+        "id": 16,
+        "start": 134,
+        "end": 262,
+        "text": "Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.",
+        "relation": "same-unit",
+        "nuclearity": "NN",
+        "left": {
+          "id": 13,
+          "start": 134,
+          "end": 155,
+          "text": "Plants that grow tall",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 2,
+            "start": 134,
+            "end": 140,
+            "text": "Plants",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 3,
+            "start": 141,
+            "end": 155,
+            "text": "that grow tall",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 15,
+          "start": 156,
+          "end": 262,
+          "text": "should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.",
+          "relation": "Joint",
+          "nuclearity": "NN",
+          "left": {
+            "id": 4,
+            "start": 156,
+            "end": 192,
+            "text": "should be surrounded by smaller ones",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 14,
+            "start": 193,
+            "end": 262,
+            "text": "and filled with others that tumble over the side of a hanging basket.",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 5,
+              "start": 193,
+              "end": 215,
+              "text": "and filled with others",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 6,
+              "start": 216,
+              "end": 262,
+              "text": "that tumble over the side of a hanging basket.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      },
+      "right": {
+        "id": 19,
+        "start": 263,
+        "end": 508,
+        "text": "Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 7,
+          "start": 263,
+          "end": 311,
+          "text": "Leaf textures and colors will also be important.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 18,
+          "start": 312,
+          "end": 508,
+          "text": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+          "relation": "same-unit",
+          "nuclearity": "NN",
+          "left": {
+            "id": 17,
+            "start": 312,
+            "end": 423,
+            "text": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above,",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 8,
+              "start": 312,
+              "end": 397,
+              "text": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 9,
+              "start": 398,
+              "end": 423,
+              "text": "floating down from above,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 10,
+            "start": 424,
+            "end": 508,
+            "text": "the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1998 @@
+[
+  {
+    "paragraph_id": 1,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_1.json",
+    "tree_rs3": "outputs/rs3/paragraph_1.rs3",
+    "tree": {
+      "id": 23,
+      "start": 0,
+      "end": 508,
+      "text": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause. Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job. Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+      "relation": "Explanation",
+      "nuclearity": "NS",
+      "left": {
+        "id": 13,
+        "start": 0,
+        "end": 107,
+        "text": "I don't believe that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause.",
+        "relation": "Attribution",
+        "nuclearity": "SN",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 15,
+          "text": "I don't believe",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 1,
+          "start": 16,
+          "end": 107,
+          "text": "that endorsing the Nuclear Freeze Initiative is the right step for California Common Cause.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 22,
+        "start": 108,
+        "end": 508,
+        "text": "Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job. Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+        "relation": "Contrast",
+        "nuclearity": "NN",
+        "left": {
+          "id": 18,
+          "start": 108,
+          "end": 318,
+          "text": "Tempting as it may be, we shouldn't embrace every popular issue that comes along. When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job.",
+          "relation": "Explanation",
+          "nuclearity": "NS",
+          "left": {
+            "id": 15,
+            "start": 108,
+            "end": 189,
+            "text": "Tempting as it may be, we shouldn't embrace every popular issue that comes along.",
+            "relation": "Contrast",
+            "nuclearity": "SN",
+            "left": {
+              "id": 2,
+              "start": 108,
+              "end": 130,
+              "text": "Tempting as it may be,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 14,
+              "start": 131,
+              "end": 189,
+              "text": "we shouldn't embrace every popular issue that comes along.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 3,
+                "start": 131,
+                "end": 171,
+                "text": "we shouldn't embrace every popular issue",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 4,
+                "start": 172,
+                "end": 189,
+                "text": "that comes along.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          },
+          "right": {
+            "id": 17,
+            "start": 190,
+            "end": 318,
+            "text": "When we do so, we use precious, limited resources where other players with superior resources are already doing an adequate job.",
+            "relation": "Background",
+            "nuclearity": "SN",
+            "left": {
+              "id": 5,
+              "start": 190,
+              "end": 204,
+              "text": "When we do so,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 16,
+              "start": 205,
+              "end": 318,
+              "text": "we use precious, limited resources where other players with superior resources are already doing an adequate job.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 6,
+                "start": 205,
+                "end": 239,
+                "text": "we use precious, limited resources",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 7,
+                "start": 240,
+                "end": 318,
+                "text": "where other players with superior resources are already doing an adequate job.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          }
+        },
+        "right": {
+          "id": 21,
+          "start": 319,
+          "end": 508,
+          "text": "Rather, I think we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+          "relation": "Attribution",
+          "nuclearity": "SN",
+          "left": {
+            "id": 8,
+            "start": 319,
+            "end": 334,
+            "text": "Rather, I think",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 20,
+            "start": 335,
+            "end": 508,
+            "text": "we will be stronger and more effective if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+            "relation": "Condition",
+            "nuclearity": "NS",
+            "left": {
+              "id": 9,
+              "start": 335,
+              "end": 373,
+              "text": "we will be stronger and more effective",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 19,
+              "start": 374,
+              "end": 508,
+              "text": "if we stick to those issues of governmental structure and process, broadly defined, that have formed the core of our agenda for years.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 10,
+                "start": 374,
+                "end": 457,
+                "text": "if we stick to those issues of governmental structure and process, broadly defined,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 11,
+                "start": 458,
+                "end": 508,
+                "text": "that have formed the core of our agenda for years.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 2,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_2.json",
+    "tree_rs3": "outputs/rs3/paragraph_2.rs3",
+    "tree": {
+      "id": 23,
+      "start": 0,
+      "end": 575,
+      "text": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts. Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 14,
+        "start": 0,
+        "end": 145,
+        "text": "As your floppy drive writes or reads, a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts.",
+        "relation": "Background",
+        "nuclearity": "SN",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 37,
+          "text": "As your floppy drive writes or reads,",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 13,
+          "start": 38,
+          "end": 145,
+          "text": "a Syncom diskette is working four ways to keep loose particles and dust from causing soft errors, dropouts.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 1,
+            "start": 38,
+            "end": 76,
+            "text": "a Syncom diskette is working four ways",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 2,
+            "start": 77,
+            "end": 145,
+            "text": "to keep loose particles and dust from causing soft errors, dropouts.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 22,
+        "start": 146,
+        "end": 575,
+        "text": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time. A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+        "relation": "Joint",
+        "nuclearity": "NN",
+        "left": {
+          "id": 15,
+          "start": 146,
+          "end": 287,
+          "text": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head, while lubricating it at the same time.",
+          "relation": "Temporal",
+          "nuclearity": "NS",
+          "left": {
+            "id": 3,
+            "start": 146,
+            "end": 248,
+            "text": "Cleaning agents on the burnished surface of the Ectype coating actually remove build-up from the head,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 4,
+            "start": 249,
+            "end": 287,
+            "text": "while lubricating it at the same time.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 21,
+          "start": 288,
+          "end": 575,
+          "text": "A carbon additive drains away static electricity before it can attract dust or lint. Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+          "relation": "Joint",
+          "nuclearity": "NN",
+          "left": {
+            "id": 16,
+            "start": 288,
+            "end": 372,
+            "text": "A carbon additive drains away static electricity before it can attract dust or lint.",
+            "relation": "Temporal",
+            "nuclearity": "NS",
+            "left": {
+              "id": 5,
+              "start": 288,
+              "end": 336,
+              "text": "A carbon additive drains away static electricity",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 6,
+              "start": 337,
+              "end": 372,
+              "text": "before it can attract dust or lint.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 20,
+            "start": 373,
+            "end": 575,
+            "text": "Strong binders hold the signal-carrying oxides tightly within the coating. And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+            "relation": "Joint",
+            "nuclearity": "NN",
+            "left": {
+              "id": 7,
+              "start": 373,
+              "end": 447,
+              "text": "Strong binders hold the signal-carrying oxides tightly within the coating.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 19,
+              "start": 448,
+              "end": 575,
+              "text": "And the non-woven jacket liner, more than just wiping the surface, provides thousands of tiny pockets to keep what it collects.",
+              "relation": "same-unit",
+              "nuclearity": "NN",
+              "left": {
+                "id": 17,
+                "start": 448,
+                "end": 514,
+                "text": "And the non-woven jacket liner, more than just wiping the surface,",
+                "relation": "Background",
+                "nuclearity": "NS",
+                "left": {
+                  "id": 8,
+                  "start": 448,
+                  "end": 479,
+                  "text": "And the non-woven jacket liner,",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                },
+                "right": {
+                  "id": 9,
+                  "start": 480,
+                  "end": 514,
+                  "text": "more than just wiping the surface,",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              },
+              "right": {
+                "id": 18,
+                "start": 515,
+                "end": 575,
+                "text": "provides thousands of tiny pockets to keep what it collects.",
+                "relation": "Elaboration",
+                "nuclearity": "NS",
+                "left": {
+                  "id": 10,
+                  "start": 515,
+                  "end": 549,
+                  "text": "provides thousands of tiny pockets",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                },
+                "right": {
+                  "id": 11,
+                  "start": 550,
+                  "end": 575,
+                  "text": "to keep what it collects.",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 3,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_3.json",
+    "tree_rs3": "outputs/rs3/paragraph_3.rs3",
+    "tree": {
+      "id": 21,
+      "start": 0,
+      "end": 508,
+      "text": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors. Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 12,
+        "start": 0,
+        "end": 133,
+        "text": "To create your own \"Victorian\" bouquet of flowers, choose varying shapes, sizes and forms, besides a variety of complementary colors.",
+        "relation": "Manner-Means",
+        "nuclearity": "NS",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 50,
+          "text": "To create your own \"Victorian\" bouquet of flowers,",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 1,
+          "start": 51,
+          "end": 133,
+          "text": "choose varying shapes, sizes and forms, besides a variety of complementary colors.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 20,
+        "start": 134,
+        "end": 508,
+        "text": "Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket. Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+        "relation": "Joint",
+        "nuclearity": "NN",
+        "left": {
+          "id": 16,
+          "start": 134,
+          "end": 262,
+          "text": "Plants that grow tall should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.",
+          "relation": "same-unit",
+          "nuclearity": "NN",
+          "left": {
+            "id": 13,
+            "start": 134,
+            "end": 155,
+            "text": "Plants that grow tall",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 2,
+              "start": 134,
+              "end": 140,
+              "text": "Plants",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 3,
+              "start": 141,
+              "end": 155,
+              "text": "that grow tall",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 15,
+            "start": 156,
+            "end": 262,
+            "text": "should be surrounded by smaller ones and filled with others that tumble over the side of a hanging basket.",
+            "relation": "Joint",
+            "nuclearity": "NN",
+            "left": {
+              "id": 4,
+              "start": 156,
+              "end": 192,
+              "text": "should be surrounded by smaller ones",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 14,
+              "start": 193,
+              "end": 262,
+              "text": "and filled with others that tumble over the side of a hanging basket.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 5,
+                "start": 193,
+                "end": 215,
+                "text": "and filled with others",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 6,
+                "start": 216,
+                "end": 262,
+                "text": "that tumble over the side of a hanging basket.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          }
+        },
+        "right": {
+          "id": 19,
+          "start": 263,
+          "end": 508,
+          "text": "Leaf textures and colors will also be important. There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 7,
+            "start": 263,
+            "end": 311,
+            "text": "Leaf textures and colors will also be important.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 18,
+            "start": 312,
+            "end": 508,
+            "text": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above, the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+            "relation": "same-unit",
+            "nuclearity": "NN",
+            "left": {
+              "id": 17,
+              "start": 312,
+              "end": 423,
+              "text": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine floating down from above,",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 8,
+                "start": 312,
+                "end": 397,
+                "text": "There is the silver-white foliage of dusty miller, the feathery threads of lotus vine",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 9,
+                "start": 398,
+                "end": 423,
+                "text": "floating down from above,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            },
+            "right": {
+              "id": 10,
+              "start": 424,
+              "end": 508,
+              "text": "the deep greens, or chartreuse, even the widely varied foliage colors of the coleus.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 4,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_4.json",
+    "tree_rs3": "outputs/rs3/paragraph_4.rs3",
+    "tree": {
+      "id": 17,
+      "start": 0,
+      "end": 331,
+      "text": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie. Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 13,
+        "start": 0,
+        "end": 138,
+        "text": "The people waiting in line carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie.",
+        "relation": "same-unit",
+        "nuclearity": "NN",
+        "left": {
+          "id": 10,
+          "start": 0,
+          "end": 26,
+          "text": "The people waiting in line",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 0,
+            "start": 0,
+            "end": 10,
+            "text": "The people",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 1,
+            "start": 11,
+            "end": 26,
+            "text": "waiting in line",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 12,
+          "start": 27,
+          "end": 138,
+          "text": "carried a message, a refutation, of claims that the jobless could be employed if only they showed enough moxie.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 2,
+            "start": 27,
+            "end": 69,
+            "text": "carried a message, a refutation, of claims",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 11,
+            "start": 70,
+            "end": 138,
+            "text": "that the jobless could be employed if only they showed enough moxie.",
+            "relation": "Condition",
+            "nuclearity": "NS",
+            "left": {
+              "id": 3,
+              "start": 70,
+              "end": 104,
+              "text": "that the jobless could be employed",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 4,
+              "start": 105,
+              "end": 138,
+              "text": "if only they showed enough moxie.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      },
+      "right": {
+        "id": 16,
+        "start": 139,
+        "end": 331,
+        "text": "Every rule has exceptions, but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+        "relation": "Contrast",
+        "nuclearity": "SN",
+        "left": {
+          "id": 5,
+          "start": 139,
+          "end": 165,
+          "text": "Every rule has exceptions,",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 15,
+          "start": 166,
+          "end": 331,
+          "text": "but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck illustrates a lack of jobs, not laziness.",
+          "relation": "same-unit",
+          "nuclearity": "NN",
+          "left": {
+            "id": 14,
+            "start": 166,
+            "end": 289,
+            "text": "but the tragic and too-common tableaux of hundreds or even thousands of people snake-lining up for any task with a paycheck",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 6,
+              "start": 166,
+              "end": 244,
+              "text": "but the tragic and too-common tableaux of hundreds or even thousands of people",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 7,
+              "start": 245,
+              "end": 289,
+              "text": "snake-lining up for any task with a paycheck",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 8,
+            "start": 290,
+            "end": 331,
+            "text": "illustrates a lack of jobs, not laziness.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 5,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_5.json",
+    "tree_rs3": "outputs/rs3/paragraph_5.rs3",
+    "tree": {
+      "id": 27,
+      "start": 0,
+      "end": 442,
+      "text": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\" We call the hood of a car a \"bonnet\" and the trunk a boot. Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 20,
+        "start": 0,
+        "end": 275,
+        "text": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\" We call the hood of a car a \"bonnet\" and the trunk a boot.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 19,
+          "start": 0,
+          "end": 216,
+          "text": "While looking over a Scottsdale, Ariz., model house one day, my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\"",
+          "relation": "Background",
+          "nuclearity": "SN",
+          "left": {
+            "id": 0,
+            "start": 0,
+            "end": 60,
+            "text": "While looking over a Scottsdale, Ariz., model house one day,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 18,
+            "start": 61,
+            "end": 216,
+            "text": "my wife was amused by the real-estate agents, who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\"",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 1,
+              "start": 61,
+              "end": 106,
+              "text": "my wife was amused by the real-estate agents,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 17,
+              "start": 107,
+              "end": 216,
+              "text": "who engaged her in the \"you talk kinda funny\" conversation. We say \"to-mah-to\" and Arizonans say \"to-may-to.\"",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 2,
+                "start": 107,
+                "end": 166,
+                "text": "who engaged her in the \"you talk kinda funny\" conversation.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 16,
+                "start": 167,
+                "end": 216,
+                "text": "We say \"to-mah-to\" and Arizonans say \"to-may-to.\"",
+                "relation": "Contrast",
+                "nuclearity": "NN",
+                "left": {
+                  "id": 15,
+                  "start": 167,
+                  "end": 185,
+                  "text": "We say \"to-mah-to\"",
+                  "relation": "Attribution",
+                  "nuclearity": "SN",
+                  "left": {
+                    "id": 3,
+                    "start": 167,
+                    "end": 173,
+                    "text": "We say",
+                    "relation": "elementary",
+                    "nuclearity": "",
+                    "left": null,
+                    "right": null
+                  },
+                  "right": {
+                    "id": 4,
+                    "start": 174,
+                    "end": 185,
+                    "text": "\"to-mah-to\"",
+                    "relation": "elementary",
+                    "nuclearity": "",
+                    "left": null,
+                    "right": null
+                  }
+                },
+                "right": {
+                  "id": 5,
+                  "start": 186,
+                  "end": 216,
+                  "text": "and Arizonans say \"to-may-to.\"",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "id": 6,
+          "start": 217,
+          "end": 275,
+          "text": "We call the hood of a car a \"bonnet\" and the trunk a boot.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 26,
+        "start": 276,
+        "end": 442,
+        "text": "Then, as my wife entered the dining room, one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+        "relation": "same-unit",
+        "nuclearity": "NN",
+        "left": {
+          "id": 7,
+          "start": 276,
+          "end": 281,
+          "text": "Then,",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 25,
+          "start": 282,
+          "end": 442,
+          "text": "as my wife entered the dining room, one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+          "relation": "Background",
+          "nuclearity": "SN",
+          "left": {
+            "id": 8,
+            "start": 282,
+            "end": 317,
+            "text": "as my wife entered the dining room,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 24,
+            "start": 318,
+            "end": 442,
+            "text": "one agent pointed to a massive chandelier and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+            "relation": "Temporal",
+            "nuclearity": "NN",
+            "left": {
+              "id": 9,
+              "start": 318,
+              "end": 359,
+              "text": "one agent pointed to a massive chandelier",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 23,
+              "start": 360,
+              "end": 442,
+              "text": "and asked, \"What would you call that in England?\" \"Ostentatious,\" my wife replied.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 21,
+                "start": 360,
+                "end": 409,
+                "text": "and asked, \"What would you call that in England?\"",
+                "relation": "Attribution",
+                "nuclearity": "SN",
+                "left": {
+                  "id": 10,
+                  "start": 360,
+                  "end": 370,
+                  "text": "and asked,",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                },
+                "right": {
+                  "id": 11,
+                  "start": 371,
+                  "end": 409,
+                  "text": "\"What would you call that in England?\"",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              },
+              "right": {
+                "id": 22,
+                "start": 410,
+                "end": 442,
+                "text": "\"Ostentatious,\" my wife replied.",
+                "relation": "Attribution",
+                "nuclearity": "NS",
+                "left": {
+                  "id": 12,
+                  "start": 410,
+                  "end": 425,
+                  "text": "\"Ostentatious,\"",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                },
+                "right": {
+                  "id": 13,
+                  "start": 426,
+                  "end": 442,
+                  "text": "my wife replied.",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 6,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_6.json",
+    "tree_rs3": "outputs/rs3/paragraph_6.rs3",
+    "tree": {
+      "id": 31,
+      "start": 0,
+      "end": 447,
+      "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. \"Smile at your wives,\" she told them. \"Smile at your husbands.\" Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 21,
+        "start": 0,
+        "end": 211,
+        "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families. \"Smile at your wives,\" she told them. \"Smile at your husbands.\"",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 18,
+          "start": 0,
+          "end": 147,
+          "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta, they asked her for some advice to take home to their families.",
+          "relation": "Temporal",
+          "nuclearity": "NN",
+          "left": {
+            "id": 0,
+            "start": 0,
+            "end": 84,
+            "text": "When a group of Americans, many in the teaching profession, visited her in Calcutta,",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 17,
+            "start": 85,
+            "end": 147,
+            "text": "they asked her for some advice to take home to their families.",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 1,
+              "start": 85,
+              "end": 115,
+              "text": "they asked her for some advice",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 2,
+              "start": 116,
+              "end": 147,
+              "text": "to take home to their families.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 20,
+          "start": 148,
+          "end": 211,
+          "text": "\"Smile at your wives,\" she told them. \"Smile at your husbands.\"",
+          "relation": "Contrast",
+          "nuclearity": "NN",
+          "left": {
+            "id": 19,
+            "start": 148,
+            "end": 185,
+            "text": "\"Smile at your wives,\" she told them.",
+            "relation": "Attribution",
+            "nuclearity": "NS",
+            "left": {
+              "id": 3,
+              "start": 148,
+              "end": 170,
+              "text": "\"Smile at your wives,\"",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 4,
+              "start": 171,
+              "end": 185,
+              "text": "she told them.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 5,
+            "start": 186,
+            "end": 211,
+            "text": "\"Smile at your husbands.\"",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 30,
+        "start": 212,
+        "end": 447,
+        "text": "Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\" \"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 25,
+          "start": 212,
+          "end": 332,
+          "text": "Thinking that perhaps the counsel was simplistic, coming from an unmarried person, one of them asked, \"Are you married?\"",
+          "relation": "Background",
+          "nuclearity": "SN",
+          "left": {
+            "id": 23,
+            "start": 212,
+            "end": 294,
+            "text": "Thinking that perhaps the counsel was simplistic, coming from an unmarried person,",
+            "relation": "Attribution",
+            "nuclearity": "SN",
+            "left": {
+              "id": 6,
+              "start": 212,
+              "end": 220,
+              "text": "Thinking",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 22,
+              "start": 221,
+              "end": 294,
+              "text": "that perhaps the counsel was simplistic, coming from an unmarried person,",
+              "relation": "Explanation",
+              "nuclearity": "NS",
+              "left": {
+                "id": 7,
+                "start": 221,
+                "end": 261,
+                "text": "that perhaps the counsel was simplistic,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 8,
+                "start": 262,
+                "end": 294,
+                "text": "coming from an unmarried person,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          },
+          "right": {
+            "id": 24,
+            "start": 295,
+            "end": 332,
+            "text": "one of them asked, \"Are you married?\"",
+            "relation": "Attribution",
+            "nuclearity": "SN",
+            "left": {
+              "id": 9,
+              "start": 295,
+              "end": 313,
+              "text": "one of them asked,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 10,
+              "start": 314,
+              "end": 332,
+              "text": "\"Are you married?\"",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 29,
+          "start": 333,
+          "end": 447,
+          "text": "\"Yes,\" she replied, to their surprise, \"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+          "relation": "Temporal",
+          "nuclearity": "NN",
+          "left": {
+            "id": 26,
+            "start": 333,
+            "end": 371,
+            "text": "\"Yes,\" she replied, to their surprise,",
+            "relation": "Attribution",
+            "nuclearity": "NS",
+            "left": {
+              "id": 11,
+              "start": 333,
+              "end": 339,
+              "text": "\"Yes,\"",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 12,
+              "start": 340,
+              "end": 371,
+              "text": "she replied, to their surprise,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 28,
+            "start": 372,
+            "end": 447,
+            "text": "\"and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+            "relation": "Temporal",
+            "nuclearity": "NS",
+            "left": {
+              "id": 13,
+              "start": 372,
+              "end": 373,
+              "text": "\"",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 27,
+              "start": 373,
+              "end": 447,
+              "text": "and I find it hard sometimes to smile at Jesus. He can be very demanding.\"",
+              "relation": "Explanation",
+              "nuclearity": "NS",
+              "left": {
+                "id": 14,
+                "start": 373,
+                "end": 420,
+                "text": "and I find it hard sometimes to smile at Jesus.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 15,
+                "start": 421,
+                "end": 447,
+                "text": "He can be very demanding.\"",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 7,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_7.json",
+    "tree_rs3": "outputs/rs3/paragraph_7.rs3",
+    "tree": {
+      "id": 13,
+      "start": 0,
+      "end": 446,
+      "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes. The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 12,
+        "start": 0,
+        "end": 294,
+        "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities. It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 10,
+          "start": 0,
+          "end": 173,
+          "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research, is the nation's first survey of how population-linked pressures affect U.S. cities.",
+          "relation": "same-unit",
+          "nuclearity": "NN",
+          "left": {
+            "id": 8,
+            "start": 0,
+            "end": 89,
+            "text": "ZPG's 1985 Urban Stress Test, created after months of persistent and exhaustive research,",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 0,
+              "start": 0,
+              "end": 29,
+              "text": "ZPG's 1985 Urban Stress Test,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 1,
+              "start": 30,
+              "end": 89,
+              "text": "created after months of persistent and exhaustive research,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 9,
+            "start": 90,
+            "end": 173,
+            "text": "is the nation's first survey of how population-linked pressures affect U.S. cities.",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 2,
+              "start": 90,
+              "end": 118,
+              "text": "is the nation's first survey",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 3,
+              "start": 119,
+              "end": 173,
+              "text": "of how population-linked pressures affect U.S. cities.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 11,
+          "start": 174,
+          "end": 294,
+          "text": "It ranks 184 urban areas on 11 different criteria ranging from crowding and birth rates to air quality and toxic wastes.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 4,
+            "start": 174,
+            "end": 223,
+            "text": "It ranks 184 urban areas on 11 different criteria",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 5,
+            "start": 224,
+            "end": 294,
+            "text": "ranging from crowding and birth rates to air quality and toxic wastes.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        }
+      },
+      "right": {
+        "id": 6,
+        "start": 295,
+        "end": 446,
+        "text": "The Urban Stress Test translates complex, technical data into an easy-to-use action tool for concerned citizens, elected officials and opinion leaders.",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      }
+    }
+  },
+  {
+    "paragraph_id": 8,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_8.json",
+    "tree_rs3": "outputs/rs3/paragraph_8.rs3",
+    "tree": {
+      "id": 15,
+      "start": 0,
+      "end": 524,
+      "text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves. The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+      "relation": "Joint",
+      "nuclearity": "NN",
+      "left": {
+        "id": 9,
+        "start": 0,
+        "end": 167,
+        "text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists who have painstakingly excavated remains of ships themselves.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 105,
+          "text": "Our knowledge of ancient shipbuilding techniques, for example, is dependent on the work of archaeologists",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 1,
+          "start": 106,
+          "end": 167,
+          "text": "who have painstakingly excavated remains of ships themselves.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 14,
+        "start": 168,
+        "end": 524,
+        "text": "The contents of shipwrecks are an equally valuable archaeological resource. Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+        "relation": "Explanation",
+        "nuclearity": "NS",
+        "left": {
+          "id": 2,
+          "start": 168,
+          "end": 243,
+          "text": "The contents of shipwrecks are an equally valuable archaeological resource.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 13,
+          "start": 244,
+          "end": 524,
+          "text": "Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site. Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 10,
+            "start": 244,
+            "end": 410,
+            "text": "Since the objects in a wreck represent a single moment in time, they provide better chronological information than even the most carefully excavated terrestrial site.",
+            "relation": "Explanation",
+            "nuclearity": "SN",
+            "left": {
+              "id": 3,
+              "start": 244,
+              "end": 307,
+              "text": "Since the objects in a wreck represent a single moment in time,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 4,
+              "start": 308,
+              "end": 410,
+              "text": "they provide better chronological information than even the most carefully excavated terrestrial site.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 12,
+            "start": 411,
+            "end": 524,
+            "text": "Moreover, perishable items such as foodstuffs, which do not survive well on land, are often preserved underwater.",
+            "relation": "same-unit",
+            "nuclearity": "NN",
+            "left": {
+              "id": 11,
+              "start": 411,
+              "end": 492,
+              "text": "Moreover, perishable items such as foodstuffs, which do not survive well on land,",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 5,
+                "start": 411,
+                "end": 457,
+                "text": "Moreover, perishable items such as foodstuffs,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 6,
+                "start": 458,
+                "end": 492,
+                "text": "which do not survive well on land,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            },
+            "right": {
+              "id": 7,
+              "start": 493,
+              "end": 524,
+              "text": "are often preserved underwater.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 9,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_9.json",
+    "tree_rs3": "outputs/rs3/paragraph_9.rs3",
+    "tree": {
+      "id": 17,
+      "start": 0,
+      "end": 400,
+      "text": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight. She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 0,
+        "start": 0,
+        "end": 100,
+        "text": "In an article for Campus Life magazine, Susan Smart describes her third and nearly last solo flight.",
+        "relation": "elementary",
+        "nuclearity": "",
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "id": 16,
+        "start": 101,
+        "end": 400,
+        "text": "She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth. After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 11,
+          "start": 101,
+          "end": 226,
+          "text": "She had been practicing a maneuver at 5,000 feet when she lost control and her Cessna 150 began spinning wildly toward earth.",
+          "relation": "Temporal",
+          "nuclearity": "NN",
+          "left": {
+            "id": 1,
+            "start": 101,
+            "end": 149,
+            "text": "She had been practicing a maneuver at 5,000 feet",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "id": 10,
+            "start": 150,
+            "end": 226,
+            "text": "when she lost control and her Cessna 150 began spinning wildly toward earth.",
+            "relation": "Temporal",
+            "nuclearity": "NN",
+            "left": {
+              "id": 2,
+              "start": 150,
+              "end": 171,
+              "text": "when she lost control",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 3,
+              "start": 172,
+              "end": 226,
+              "text": "and her Cessna 150 began spinning wildly toward earth.",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "id": 15,
+          "start": 227,
+          "end": 400,
+          "text": "After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls. It's built to fly on its own.\"",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 13,
+            "start": 227,
+            "end": 369,
+            "text": "After several seconds of panic, she recalled her instructor's words: \"If you ever go into a spin in a Cessna 150, just let go of the controls.",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 4,
+              "start": 227,
+              "end": 295,
+              "text": "After several seconds of panic, she recalled her instructor's words:",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 12,
+              "start": 296,
+              "end": 369,
+              "text": "\"If you ever go into a spin in a Cessna 150, just let go of the controls.",
+              "relation": "Condition",
+              "nuclearity": "SN",
+              "left": {
+                "id": 5,
+                "start": 296,
+                "end": 340,
+                "text": "\"If you ever go into a spin in a Cessna 150,",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 6,
+                "start": 341,
+                "end": 369,
+                "text": "just let go of the controls.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          },
+          "right": {
+            "id": 14,
+            "start": 370,
+            "end": 400,
+            "text": "It's built to fly on its own.\"",
+            "relation": "Enablement",
+            "nuclearity": "NS",
+            "left": {
+              "id": 7,
+              "start": 370,
+              "end": 380,
+              "text": "It's built",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 8,
+              "start": 381,
+              "end": 400,
+              "text": "to fly on its own.\"",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "paragraph_id": 10,
+    "status": "success",
+    "tree_json": "outputs/trees/paragraph_10.json",
+    "tree_rs3": "outputs/rs3/paragraph_10.rs3",
+    "tree": {
+      "id": 27,
+      "start": 0,
+      "end": 572,
+      "text": "This paper is part of an effort to relate various accounts. It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+      "relation": "Elaboration",
+      "nuclearity": "NS",
+      "left": {
+        "id": 15,
+        "start": 0,
+        "end": 59,
+        "text": "This paper is part of an effort to relate various accounts.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 0,
+          "start": 0,
+          "end": 31,
+          "text": "This paper is part of an effort",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "id": 1,
+          "start": 32,
+          "end": 59,
+          "text": "to relate various accounts.",
+          "relation": "elementary",
+          "nuclearity": "",
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "id": 26,
+        "start": 60,
+        "end": 572,
+        "text": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics. Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+        "relation": "Elaboration",
+        "nuclearity": "NS",
+        "left": {
+          "id": 17,
+          "start": 60,
+          "end": 187,
+          "text": "It is the first in a pair of papers that compare two particular accounts: Rhetorical Structure Theory and Systemic Linguistics.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 16,
+            "start": 60,
+            "end": 133,
+            "text": "It is the first in a pair of papers that compare two particular accounts:",
+            "relation": "Elaboration",
+            "nuclearity": "NS",
+            "left": {
+              "id": 2,
+              "start": 60,
+              "end": 95,
+              "text": "It is the first in a pair of papers",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 3,
+              "start": 96,
+              "end": 133,
+              "text": "that compare two particular accounts:",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "id": 4,
+            "start": 134,
+            "end": 187,
+            "text": "Rhetorical Structure Theory and Systemic Linguistics.",
+            "relation": "elementary",
+            "nuclearity": "",
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "id": 25,
+          "start": 188,
+          "end": 572,
+          "text": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s. Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+          "relation": "Elaboration",
+          "nuclearity": "NS",
+          "left": {
+            "id": 22,
+            "start": 188,
+            "end": 433,
+            "text": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts. Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+            "relation": "Contrast",
+            "nuclearity": "NN",
+            "left": {
+              "id": 20,
+              "start": 188,
+              "end": 336,
+              "text": "Rhetorical Structure Theory, initially formulated in 1983, describes texts in terms of functionally-defined relations that hold between their parts.",
+              "relation": "same-unit",
+              "nuclearity": "NN",
+              "left": {
+                "id": 18,
+                "start": 188,
+                "end": 246,
+                "text": "Rhetorical Structure Theory, initially formulated in 1983,",
+                "relation": "Elaboration",
+                "nuclearity": "NS",
+                "left": {
+                  "id": 5,
+                  "start": 188,
+                  "end": 216,
+                  "text": "Rhetorical Structure Theory,",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                },
+                "right": {
+                  "id": 6,
+                  "start": 217,
+                  "end": 246,
+                  "text": "initially formulated in 1983,",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              },
+              "right": {
+                "id": 19,
+                "start": 247,
+                "end": 336,
+                "text": "describes texts in terms of functionally-defined relations that hold between their parts.",
+                "relation": "Elaboration",
+                "nuclearity": "NS",
+                "left": {
+                  "id": 7,
+                  "start": 247,
+                  "end": 305,
+                  "text": "describes texts in terms of functionally-defined relations",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                },
+                "right": {
+                  "id": 8,
+                  "start": 306,
+                  "end": 336,
+                  "text": "that hold between their parts.",
+                  "relation": "elementary",
+                  "nuclearity": "",
+                  "left": null,
+                  "right": null
+                }
+              }
+            },
+            "right": {
+              "id": 21,
+              "start": 337,
+              "end": 433,
+              "text": "Systemic Linguistics is a much more comprehensive view of language initiated in the early 1960s.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 9,
+                "start": 337,
+                "end": 403,
+                "text": "Systemic Linguistics is a much more comprehensive view of language",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 10,
+                "start": 404,
+                "end": 433,
+                "text": "initiated in the early 1960s.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          },
+          "right": {
+            "id": 24,
+            "start": 434,
+            "end": 572,
+            "text": "Where the two approaches are comparable, Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+            "relation": "Contrast",
+            "nuclearity": "SN",
+            "left": {
+              "id": 11,
+              "start": 434,
+              "end": 474,
+              "text": "Where the two approaches are comparable,",
+              "relation": "elementary",
+              "nuclearity": "",
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "id": 23,
+              "start": 475,
+              "end": 572,
+              "text": "Systemic Linguistics describes texts in terms of categories of processes which the texts perform.",
+              "relation": "Elaboration",
+              "nuclearity": "NS",
+              "left": {
+                "id": 12,
+                "start": 475,
+                "end": 547,
+                "text": "Systemic Linguistics describes texts in terms of categories of processes",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              },
+              "right": {
+                "id": 13,
+                "start": 548,
+                "end": 572,
+                "text": "which the texts perform.",
+                "relation": "elementary",
+                "nuclearity": "",
+                "left": null,
+                "right": null
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+]
