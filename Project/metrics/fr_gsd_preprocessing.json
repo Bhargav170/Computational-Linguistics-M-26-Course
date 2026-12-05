@@ -1,0 +1,200 @@
+{
+  "dataset": "fr_gsd",
+  "task": "UPOS tagging with gold word segmentation",
+  "policy": {
+    "splits": "Original splits preserved",
+    "word_forms": "Unchanged; case, accents and punctuation retained",
+    "multiword_entries": "Skip wrappers; keep constituent words",
+    "empty_nodes": "Skip",
+    "duplicate_sentences": "Audit only; retain",
+    "overlap_matching": "Exact case-sensitive token sequences",
+    "oov_definition": "Exact word form absent from training vocabulary"
+  },
+  "source_sha256": {
+    "train": "1f34be40a4c21a7576c30010398a1b52c88e6b15654ba900bd334b406eaa7ba4",
+    "dev": "e3e351618331fe2848be11dcd72c7c3bb5ab64957026ece704af5ff712234732",
+    "test": "a75470b1faa49e39c38a85e68bdb444fcd82a08b1600e58975b7ee52091ff8df"
+  },
+  "splits": {
+    "train": {
+      "sentences": 14450,
+      "words": 354648,
+      "vocabulary_size": 42305,
+      "mean_sentence_length": 24.543114186851213,
+      "max_sentence_length": 390,
+      "missing_text_metadata": 0,
+      "skipped_multiword_entries": 9686,
+      "skipped_empty_nodes": 0,
+      "repeated_token_sequence_types": 0,
+      "extra_sentence_copies": 0,
+      "token_sequence_types_with_conflicting_tags": 0,
+      "tag_counts": {
+        "ADJ": 21001,
+        "ADP": 56336,
+        "ADV": 12394,
+        "AUX": 11586,
+        "CCONJ": 9436,
+        "DET": 54112,
+        "INTJ": 72,
+        "NOUN": 66669,
+        "NUM": 9290,
+        "PART": 0,
+        "PRON": 15963,
+        "PROPN": 24656,
+        "PUNCT": 39017,
+        "SCONJ": 2602,
+        "SYM": 617,
+        "VERB": 28185,
+        "X": 2712
+      },
+      "tag_percentages": {
+        "ADJ": 5.921646252058379,
+        "ADP": 15.88504658139902,
+        "ADV": 3.494732805486003,
+        "AUX": 3.266901265480138,
+        "CCONJ": 2.6606663508605717,
+        "DET": 15.257945906927432,
+        "INTJ": 0.020301820396562226,
+        "NOUN": 18.79863977803343,
+        "NUM": 2.619498770611987,
+        "PART": 0.0,
+        "PRON": 4.501082763754483,
+        "PROPN": 6.952245606911642,
+        "PUNCT": 11.001612866842615,
+        "SCONJ": 0.7336852315535404,
+        "SYM": 0.17397532200942906,
+        "VERB": 7.947316776070921,
+        "X": 0.7647019016038438
+      }
+    },
+    "dev": {
+      "sentences": 1476,
+      "words": 35721,
+      "vocabulary_size": 9274,
+      "mean_sentence_length": 24.201219512195124,
+      "max_sentence_length": 114,
+      "missing_text_metadata": 0,
+      "skipped_multiword_entries": 1057,
+      "skipped_empty_nodes": 0,
+      "repeated_token_sequence_types": 0,
+      "extra_sentence_copies": 0,
+      "token_sequence_types_with_conflicting_tags": 0,
+      "tag_counts": {
+        "ADJ": 2211,
+        "ADP": 5728,
+        "ADV": 1219,
+        "AUX": 1136,
+        "CCONJ": 946,
+        "DET": 5506,
+        "INTJ": 6,
+        "NOUN": 6792,
+        "NUM": 961,
+        "PART": 0,
+        "PRON": 1568,
+        "PROPN": 2550,
+        "PUNCT": 3802,
+        "SCONJ": 253,
+        "SYM": 62,
+        "VERB": 2763,
+        "X": 218
+      },
+      "tag_percentages": {
+        "ADJ": 6.189636348366507,
+        "ADP": 16.03538534755466,
+        "ADV": 3.4125584390134653,
+        "AUX": 3.180202122001064,
+        "CCONJ": 2.64830211920159,
+        "DET": 15.41390218638896,
+        "INTJ": 0.01679684219366759,
+        "NOUN": 19.014025363231713,
+        "NUM": 2.690294224685759,
+        "PART": 0.0,
+        "PRON": 4.3895747599451305,
+        "PROPN": 7.138657932308726,
+        "PUNCT": 10.643599003387363,
+        "SCONJ": 0.7082668458329834,
+        "SYM": 0.1735673693345651,
+        "VERB": 7.734945830183926,
+        "X": 0.6102852663699224
+      },
+      "oov_relative_to_train": {
+        "unseen_word_occurrences": 2706,
+        "unseen_word_types": 2592,
+        "unseen_word_percentage": 7.575375829344083
+      }
+    },
+    "test": {
+      "sentences": 416,
+      "words": 10017,
+      "vocabulary_size": 3280,
+      "mean_sentence_length": 24.079326923076923,
+      "max_sentence_length": 91,
+      "missing_text_metadata": 0,
+      "skipped_multiword_entries": 279,
+      "skipped_empty_nodes": 0,
+      "repeated_token_sequence_types": 0,
+      "extra_sentence_copies": 0,
+      "token_sequence_types_with_conflicting_tags": 0,
+      "tag_counts": {
+        "ADJ": 609,
+        "ADP": 1479,
+        "ADV": 485,
+        "AUX": 359,
+        "CCONJ": 252,
+        "DET": 1479,
+        "INTJ": 9,
+        "NOUN": 1870,
+        "NUM": 229,
+        "PART": 0,
+        "PRON": 558,
+        "PROPN": 487,
+        "PUNCT": 1186,
+        "SCONJ": 128,
+        "SYM": 39,
+        "VERB": 821,
+        "X": 27
+      },
+      "tag_percentages": {
+        "ADJ": 6.079664570230608,
+        "ADP": 14.764899670560048,
+        "ADV": 4.841768992712389,
+        "AUX": 3.5839073574922633,
+        "CCONJ": 2.5157232704402515,
+        "DET": 14.764899670560048,
+        "INTJ": 0.08984725965858041,
+        "NOUN": 18.668263951282817,
+        "NUM": 2.286113606868324,
+        "PART": 0.0,
+        "PRON": 5.570530098831986,
+        "PROPN": 4.861735050414295,
+        "PUNCT": 11.839872217230708,
+        "SCONJ": 1.2778276929220325,
+        "SYM": 0.3893381251871818,
+        "VERB": 8.196066686632724,
+        "X": 0.2695417789757412
+      },
+      "oov_relative_to_train": {
+        "unseen_word_occurrences": 598,
+        "unseen_word_types": 587,
+        "unseen_word_percentage": 5.969851252870121
+      }
+    }
+  },
+  "between_splits": {
+    "train_vs_dev": {
+      "shared_sentence_ids": 0,
+      "shared_token_sequence_types": 1,
+      "sentences_in_second_seen_in_first": 1
+    },
+    "train_vs_test": {
+      "shared_sentence_ids": 0,
+      "shared_token_sequence_types": 0,
+      "sentences_in_second_seen_in_first": 0
+    },
+    "dev_vs_test": {
+      "shared_sentence_ids": 0,
+      "shared_token_sequence_types": 1,
+      "sentences_in_second_seen_in_first": 1
+    }
+  }
+}

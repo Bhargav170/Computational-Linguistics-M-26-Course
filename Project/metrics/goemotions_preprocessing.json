@@ -1,0 +1,152 @@
+{
+  "task": "Single-label classification into six emotion groups plus Neutral",
+  "class_order": [
+    "Joy",
+    "Anger",
+    "Disgust",
+    "Sadness",
+    "Fear",
+    "Surprise",
+    "Neutral"
+  ],
+  "mapping": {
+    "Joy": [
+      "admiration",
+      "amusement",
+      "approval",
+      "caring",
+      "desire",
+      "excitement",
+      "gratitude",
+      "joy",
+      "love",
+      "optimism",
+      "pride",
+      "relief"
+    ],
+    "Anger": [
+      "anger",
+      "annoyance",
+      "disapproval"
+    ],
+    "Disgust": [
+      "disgust"
+    ],
+    "Sadness": [
+      "disappointment",
+      "embarrassment",
+      "grief",
+      "remorse",
+      "sadness"
+    ],
+    "Fear": [
+      "fear",
+      "nervousness"
+    ],
+    "Surprise": [
+      "confusion",
+      "curiosity",
+      "realization",
+      "surprise"
+    ],
+    "Neutral": [
+      "neutral"
+    ]
+  },
+  "neutral_policy": "Keep neutral-only examples; exclude neutral mixed with emotions",
+  "mixed_group_policy": "Keep examples mapping to exactly one group; exclude examples mapping to multiple groups",
+  "text_processing": "None; original text preserved",
+  "split_policy": "Original train/dev/test splits preserved",
+  "source_sha256": {
+    "emotions.txt": "45c3ef86782d2a4d7fedcd6d8c111aa0d0e94720689bd164fac94fefb4495a89",
+    "train.tsv": "1c254a142be5c00e80d819b9ae1bbd36d94b2eeb8f4b1271846508d57e57d9c5",
+    "dev.tsv": "575489c079c9de1097062a01738f998590d6b7ead66dd1c9fd1d2ba01fd8bc62",
+    "test.tsv": "0587b2dd8b27b97352adbfc3fb083d46005c8946657fdc2b1ca8b1cc7f1f8be4"
+  },
+  "splits": {
+    "train": {
+      "original_examples": 43410,
+      "retained_examples": 39555,
+      "excluded_examples": 3855,
+      "retained_percentage": 91.12,
+      "exclusion_reasons": {
+        "neutral_mixed_with_emotion": 1396,
+        "multiple_emotion_groups": 2459
+      },
+      "class_counts": {
+        "Joy": 15216,
+        "Anger": 4293,
+        "Disgust": 498,
+        "Sadness": 2326,
+        "Fear": 541,
+        "Surprise": 3858,
+        "Neutral": 12823
+      },
+      "class_percentages": {
+        "Joy": 38.47,
+        "Anger": 10.85,
+        "Disgust": 1.26,
+        "Sadness": 5.88,
+        "Fear": 1.37,
+        "Surprise": 9.75,
+        "Neutral": 32.42
+      }
+    },
+    "dev": {
+      "original_examples": 5426,
+      "retained_examples": 4946,
+      "excluded_examples": 480,
+      "retained_percentage": 91.15,
+      "exclusion_reasons": {
+        "neutral_mixed_with_emotion": 174,
+        "multiple_emotion_groups": 306
+      },
+      "class_counts": {
+        "Joy": 1941,
+        "Anger": 555,
+        "Disgust": 61,
+        "Sadness": 266,
+        "Fear": 72,
+        "Surprise": 459,
+        "Neutral": 1592
+      },
+      "class_percentages": {
+        "Joy": 39.24,
+        "Anger": 11.22,
+        "Disgust": 1.23,
+        "Sadness": 5.38,
+        "Fear": 1.46,
+        "Surprise": 9.28,
+        "Neutral": 32.19
+      }
+    },
+    "test": {
+      "original_examples": 5427,
+      "retained_examples": 4968,
+      "excluded_examples": 459,
+      "retained_percentage": 91.54,
+      "exclusion_reasons": {
+        "neutral_mixed_with_emotion": 181,
+        "multiple_emotion_groups": 278
+      },
+      "class_counts": {
+        "Joy": 1863,
+        "Anger": 572,
+        "Disgust": 76,
+        "Sadness": 283,
+        "Fear": 80,
+        "Surprise": 488,
+        "Neutral": 1606
+      },
+      "class_percentages": {
+        "Joy": 37.5,
+        "Anger": 11.51,
+        "Disgust": 1.53,
+        "Sadness": 5.7,
+        "Fear": 1.61,
+        "Surprise": 9.82,
+        "Neutral": 32.33
+      }
+    }
+  }
+}

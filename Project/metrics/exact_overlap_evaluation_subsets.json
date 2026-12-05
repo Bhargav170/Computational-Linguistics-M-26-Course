@@ -1,0 +1,71 @@
+{
+  "goemotions": {
+    "dev": {
+      "compared_against": [
+        "train"
+      ],
+      "original_examples": 4946,
+      "retained_examples": 4904,
+      "excluded_examples": 42
+    },
+    "test": {
+      "compared_against": [
+        "train",
+        "dev"
+      ],
+      "original_examples": 4968,
+      "retained_examples": 4928,
+      "excluded_examples": 40
+    }
+  },
+  "en_ewt": {
+    "dev": {
+      "compared_against": [
+        "train"
+      ],
+      "original_examples": 2001,
+      "retained_examples": 1933,
+      "excluded_examples": 68,
+      "original_tokens": 25147,
+      "retained_tokens": 25010,
+      "excluded_tokens": 137
+    },
+    "test": {
+      "compared_against": [
+        "train",
+        "dev"
+      ],
+      "original_examples": 2077,
+      "retained_examples": 1962,
+      "excluded_examples": 115,
+      "original_tokens": 25094,
+      "retained_tokens": 24859,
+      "excluded_tokens": 235
+    }
+  },
+  "fr_gsd": {
+    "dev": {
+      "compared_against": [
+        "train"
+      ],
+      "original_examples": 1476,
+      "retained_examples": 1475,
+      "excluded_examples": 1,
+      "original_tokens": 35721,
+      "retained_tokens": 35716,
+      "excluded_tokens": 5
+    },
+    "test": {
+      "compared_against": [
+        "train",
+        "dev"
+      ],
+      "original_examples": 416,
+      "retained_examples": 415,
+      "excluded_examples": 1,
+      "original_tokens": 10017,
+      "retained_tokens": 9966,
+      "excluded_tokens": 51
+    }
+  }
+}

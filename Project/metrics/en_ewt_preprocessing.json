@@ -1,0 +1,200 @@
+{
+  "dataset": "en_ewt",
+  "task": "UPOS tagging with gold word segmentation",
+  "policy": {
+    "splits": "Original splits preserved",
+    "word_forms": "Unchanged; case, accents and punctuation retained",
+    "multiword_entries": "Skip wrappers; keep constituent words",
+    "empty_nodes": "Skip",
+    "duplicate_sentences": "Audit only; retain",
+    "overlap_matching": "Exact case-sensitive token sequences",
+    "oov_definition": "Exact word form absent from training vocabulary"
+  },
+  "source_sha256": {
+    "train": "6fe5692f2e02198262483daba0626efe346dd19f0ce6c3ee7728b08af9b90a9c",
+    "dev": "de507882611c54f19934f9a65d654b37f55a5c315da1794b9f13348b28b39c12",
+    "test": "b837531faddd54f5c89cf5259cfe5306b075556a9ff19b2271393df29c6b02f8"
+  },
+  "splits": {
+    "train": {
+      "sentences": 12544,
+      "words": 204577,
+      "vocabulary_size": 19674,
+      "mean_sentence_length": 16.308753188775512,
+      "max_sentence_length": 159,
+      "missing_text_metadata": 0,
+      "skipped_multiword_entries": 2614,
+      "skipped_empty_nodes": 37,
+      "repeated_token_sequence_types": 426,
+      "extra_sentence_copies": 810,
+      "token_sequence_types_with_conflicting_tags": 5,
+      "tag_counts": {
+        "ADJ": 13136,
+        "ADP": 17714,
+        "ADV": 10172,
+        "AUX": 12815,
+        "CCONJ": 6687,
+        "DET": 16299,
+        "INTJ": 695,
+        "NOUN": 34751,
+        "NUM": 4126,
+        "PART": 5748,
+        "PRON": 18677,
+        "PROPN": 12620,
+        "PUNCT": 23596,
+        "SCONJ": 3819,
+        "SYM": 746,
+        "VERB": 22576,
+        "X": 400
+      },
+      "tag_percentages": {
+        "ADJ": 6.421054175200536,
+        "ADP": 8.658842391862233,
+        "ADV": 4.972210952355348,
+        "AUX": 6.264145040742606,
+        "CCONJ": 3.2686958944553886,
+        "DET": 7.967171285139581,
+        "INTJ": 0.33972538457402346,
+        "NOUN": 16.98675804220416,
+        "NUM": 2.0168445133128357,
+        "PART": 2.8097000151532185,
+        "PRON": 9.129569795236023,
+        "PROPN": 6.168826407660685,
+        "PUNCT": 11.534043416415335,
+        "SCONJ": 1.8667787678966843,
+        "SYM": 0.364654873226218,
+        "VERB": 11.035453643371444,
+        "X": 0.19552540119368259
+      }
+    },
+    "dev": {
+      "sentences": 2001,
+      "words": 25147,
+      "vocabulary_size": 5494,
+      "mean_sentence_length": 12.567216391804099,
+      "max_sentence_length": 75,
+      "missing_text_metadata": 0,
+      "skipped_multiword_entries": 359,
+      "skipped_empty_nodes": 4,
+      "repeated_token_sequence_types": 45,
+      "extra_sentence_copies": 88,
+      "token_sequence_types_with_conflicting_tags": 0,
+      "tag_counts": {
+        "ADJ": 1865,
+        "ADP": 2038,
+        "ADV": 1232,
+        "AUX": 1567,
+        "CCONJ": 779,
+        "DET": 1900,
+        "INTJ": 115,
+        "NOUN": 4210,
+        "NUM": 383,
+        "PART": 647,
+        "PRON": 2225,
+        "PROPN": 1867,
+        "PUNCT": 3075,
+        "SCONJ": 397,
+        "SYM": 81,
+        "VERB": 2707,
+        "X": 59
+      },
+      "tag_percentages": {
+        "ADJ": 7.416391617290333,
+        "ADP": 8.104346442915656,
+        "ADV": 4.8991927466497,
+        "AUX": 6.231359605519545,
+        "CCONJ": 3.0977850240585356,
+        "DET": 7.555573229411063,
+        "INTJ": 0.4573110112538275,
+        "NOUN": 16.74155962937925,
+        "NUM": 1.5230444983497038,
+        "PART": 2.572871515488925,
+        "PRON": 8.847973913389271,
+        "PROPN": 7.424344852268661,
+        "PUNCT": 12.228098779178431,
+        "SCONJ": 1.5787171431979958,
+        "SYM": 0.3221060166222611,
+        "VERB": 10.764703543166183,
+        "X": 0.2346204318606593
+      },
+      "oov_relative_to_train": {
+        "unseen_word_occurrences": 2088,
+        "unseen_word_types": 1662,
+        "unseen_word_percentage": 8.303177317373843
+      }
+    },
+    "test": {
+      "sentences": 2077,
+      "words": 25094,
+      "vocabulary_size": 5629,
+      "mean_sentence_length": 12.08184882041406,
+      "max_sentence_length": 81,
+      "missing_text_metadata": 0,
+      "skipped_multiword_entries": 354,
+      "skipped_empty_nodes": 2,
+      "repeated_token_sequence_types": 56,
+      "extra_sentence_copies": 106,
+      "token_sequence_types_with_conflicting_tags": 0,
+      "tag_counts": {
+        "ADJ": 1788,
+        "ADP": 2025,
+        "ADV": 1191,
+        "AUX": 1543,
+        "CCONJ": 736,
+        "DET": 1897,
+        "INTJ": 121,
+        "NOUN": 4123,
+        "NUM": 542,
+        "PART": 649,
+        "PRON": 2164,
+        "PROPN": 2075,
+        "PUNCT": 3096,
+        "SCONJ": 384,
+        "SYM": 113,
+        "VERB": 2605,
+        "X": 42
+      },
+      "tag_percentages": {
+        "ADJ": 7.125209213357775,
+        "ADP": 8.069658085598151,
+        "ADV": 4.746154459233283,
+        "AUX": 6.148880210408863,
+        "CCONJ": 2.932972025185303,
+        "DET": 7.559575994261577,
+        "INTJ": 0.48218697696660556,
+        "NOUN": 16.430222363911692,
+        "NUM": 2.1598788555033077,
+        "PART": 2.5862756037299754,
+        "PRON": 8.623575356658963,
+        "PROPN": 8.268908902526501,
+        "PUNCT": 12.337610584203395,
+        "SCONJ": 1.5302462740097234,
+        "SYM": 0.45030684625806966,
+        "VERB": 10.380967561967005,
+        "X": 0.1673706862198135
+      },
+      "oov_relative_to_train": {
+        "unseen_word_occurrences": 2292,
+        "unseen_word_types": 1836,
+        "unseen_word_percentage": 9.133657447995537
+      }
+    }
+  },
+  "between_splits": {
+    "train_vs_dev": {
+      "shared_sentence_ids": 0,
+      "shared_token_sequence_types": 36,
+      "sentences_in_second_seen_in_first": 68
+    },
+    "train_vs_test": {
+      "shared_sentence_ids": 0,
+      "shared_token_sequence_types": 47,
+      "sentences_in_second_seen_in_first": 94
+    },
+    "dev_vs_test": {
+      "shared_sentence_ids": 0,
+      "shared_token_sequence_types": 27,
+      "sentences_in_second_seen_in_first": 73
+    }
+  }
+}

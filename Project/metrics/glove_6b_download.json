@@ -1,0 +1,22 @@
+{
+  "resource": "GloVe 6B",
+  "language": "English",
+  "dimensions": 300,
+  "vocabulary_rows": 400001,
+  "unique_entries": 400001,
+  "ordinary_vocabulary_rows": 400000,
+  "special_entries": [
+    "<unk>"
+  ],
+  "casing": "uncased",
+  "pretraining_corpus": "Wikipedia 2014 and Gigaword 5",
+  "source_url": "https://huggingface.co/stanfordnlp/glove/resolve/main/glove.6B.zip",
+  "vector_file": "embeddings/glove/glove.6B.300d.txt",
+  "vector_file_bytes": 1037965801,
+  "vector_file_sha256": "a12599d41e3589c7160be27fffe5b0080eccd0f0c75f46666c59f90188093c40",
+  "size_matches_zip": true,
+  "crc_matches_zip": true,
+  "all_vectors_finite": true,
+  "duplicate_entries": 0,
+  "unknown_word_policy": "Exclude <unk> from ordinary lookup. Use zero vectors for unavailable POS words. For emotion classification, average available word vectors; use a zero vector when no word vectors are available."
+}

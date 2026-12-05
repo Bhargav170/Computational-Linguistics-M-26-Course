@@ -1,0 +1,42 @@
+{
+  "within_splits": {
+    "train": {
+      "examples": 39555,
+      "empty_or_whitespace_texts": 0,
+      "repeated_exact_text_types": 108,
+      "extra_exact_text_copies": 168,
+      "exact_text_types_with_conflicting_labels": 22
+    },
+    "dev": {
+      "examples": 4946,
+      "empty_or_whitespace_texts": 0,
+      "repeated_exact_text_types": 2,
+      "extra_exact_text_copies": 3,
+      "exact_text_types_with_conflicting_labels": 0
+    },
+    "test": {
+      "examples": 4968,
+      "empty_or_whitespace_texts": 0,
+      "repeated_exact_text_types": 5,
+      "extra_exact_text_copies": 6,
+      "exact_text_types_with_conflicting_labels": 0
+    }
+  },
+  "between_splits": {
+    "train_vs_dev": {
+      "shared_ids": 0,
+      "shared_exact_text_types": 40,
+      "examples_in_second_with_text_seen_in_first": 42
+    },
+    "train_vs_test": {
+      "shared_ids": 0,
+      "shared_exact_text_types": 30,
+      "examples_in_second_with_text_seen_in_first": 35
+    },
+    "dev_vs_test": {
+      "shared_ids": 0,
+      "shared_exact_text_types": 10,
+      "examples_in_second_with_text_seen_in_first": 13
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "baseline": "Training-majority classifier",
+  "predicted_class": "Joy",
+  "class_order": [
+    "Joy",
+    "Anger",
+    "Disgust",
+    "Sadness",
+    "Fear",
+    "Surprise",
+    "Neutral"
+  ],
+  "zero_division_policy": 0,
+  "training_class_counts": {
+    "Joy": 15216,
+    "Anger": 4293,
+    "Disgust": 498,
+    "Sadness": 2326,
+    "Fear": 541,
+    "Surprise": 3858,
+    "Neutral": 12823
+  },
+  "validation_full": {
+    "examples": 4946,
+    "accuracy": 0.3924383340072786,
+    "macro_f1": 0.08052438341388538,
+    "per_class": {
+      "Joy": {
+        "precision": 0.3924383340072786,
+        "recall": 1.0,
+        "f1": 0.5636706838971977,
+        "support": 1941
+      },
+      "Anger": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 555
+      },
+      "Disgust": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 61
+      },
+      "Sadness": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 266
+      },
+      "Fear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 72
+      },
+      "Surprise": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 459
+      },
+      "Neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1592
+      }
+    }
+  },
+  "validation_unseen_exact_text": {
+    "examples": 4904,
+    "accuracy": 0.39029363784665577,
+    "macro_f1": 0.0802078531617986,
+    "per_class": {
+      "Joy": {
+        "precision": 0.39029363784665577,
+        "recall": 1.0,
+        "f1": 0.5614549721325902,
+        "support": 1914
+      },
+      "Anger": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 553
+      },
+      "Disgust": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 60
+      },
+      "Sadness": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 266
+      },
+      "Fear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 71
+      },
+      "Surprise": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 455
+      },
+      "Neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1585
+      }
+    }
+  }
+}
